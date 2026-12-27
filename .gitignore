@@ -1,0 +1,67 @@
+# User-specific project settings (window positions, last opened files, etc.)
+*.kicad_prl
+
+# Backup files
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_pro-bak
+*.bak
+
+# Auto-save files
+*auto_saved_files#
+_autosave-*
+*.tmp
+
+# KiCad lock files
+*.lck
+
+# KiCad ERC and DRC reports
+*.rpt
+
+# KiCad History folder
+.history
+
+# Recreatable cache
+fp-info-cache
+
+# KiCad v5 legacy files (safe to ignore if you ever opened old projects)
+
+*-cache.lib
+*-rescue.lib
+*-rescue.dcm
+*.dcm-bak
+
+# Generated manufacturing / plot outputs
+
+gerber/
+gerbers/
+*.zip
+
+# Kicad .history tracking
+
+.history
+
+# Editors / OS junk
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+
+*.swp
+*.swo
+*~      
+# Simulation scratch and build outputs
+ngspice_simulations/work/
+*.raw
+*.pkl
+__pycache__/
+claude_simulations/**/tdmd
+claude_simulations/**/tdml
+claude_simulations/**/tdmg
+claude_simulations/**/sim
+.venv/
+
+# Rust build output
+target/
