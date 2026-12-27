@@ -4,6 +4,26 @@ USB-C dongle that reads servo pulses from an RC receiver and appears to the comp
 
 Status (2026-12-28): schematic and a first routed PCB exist. Not ready to order: receiver measurements are missing. No firmware yet, and nothing tested on hardware.
 
+## Next steps
+
+1. The user measures the R304SB with calipers (unpowered). Record the results under Mechanical and replace the photo estimates:
+   - CH4 to S.BUS2, same edge of both pins: about 11.5 mm expected; 10.2 mm would mean 2.54 mm spacing.
+   - Top of the case to the pin tips, and to the floor of the opening. This decides whether the sockets reach and how much gap is left; the underside parts need at least 2 mm.
+   - Size of the opening around the pins, and pins to the case edges (compare with 27.5, 32.6 and 8.4 mm below).
+2. The user prints the board 1:1 and lays it on the receiver.
+3. Correct positions if needed, then tidy the autorouted tracks: fewer underside tracks below U1 and around the USB lines, so the ground there is less broken up.
+4. The user scopes the receiver outputs (see Open questions).
+5. Check the slot and 0.15 mm clearance rules of the chosen PCB maker, then make the manufacturing files.
+6. Write the decoder and simulator. This does not depend on the hardware steps.
+
+## Decisions made
+
+- Two layers. Four only if the first board shows reception problems; inner ground layers can be added without moving anything.
+- No delay on the receiver's power: the 3.3 V rail comes up well before the receiver should send pulses.
+- Rust, not C, for all code, including the simulator (user preference). The toolchain belongs in the container.
+- S.BUS is wired but optional. The servo pulses are the main input because they work with every brand.
+- If plugging directly onto the receiver fails, use soldered servo leads in the same holes.
+
 ## Layout
 
 - `kicad/`: the KiCad 10 project. The user edits it in the GUI: make small edits, never regenerate or overwrite the schematic or PCB. Ask the user to close or reload KiCad around edits.
@@ -95,7 +115,13 @@ After every PCB edit (two silkscreen warnings at the USB connector are expected)
 kicad-cli pcb drc --severity-error --schematic-parity --exit-code-violations -o /tmp/drc.rpt kicad/rally-dongle.kicad_pcb
 ```
 
+The board was routed with freerouting-cli 2.6.0 (Linux build from its GitHub releases, no Java needed) through `pcbnew.ExportSpecctraDSN` and `ImportSpecctraSES`; it is not in the container. To repeat it: work on a copy, give the export an outline 0.2 mm smaller so copper stays off the edge, run `freerouting-cli -de in.dsn -do out.ses -mp 60`, import, refill the zones and run DRC. The container also lacks KiCad's 3D models, so renders made there show a bare board.
+
 The container has no USB access, so flashing (`probe-rs`, or USB DFU on an empty chip) and controller tests happen on the host.
+
+## Equipment
+
+The user has an oscilloscope and a small logic analyser (no experience with it yet), and may buy an ST-Link. A NUCLEO-C071RB would allow firmware tests before the PCB exists; it is not confirmed that it can program an external board.
 
 ## Open questions
 
