@@ -22,9 +22,14 @@ Status (2026-12-28): schematic drafted. No PCB layout or firmware yet, and nothi
 
 ## Mechanical
 
-- The board plugs directly onto the top of the R304SB (35.1 x 23.2 x 8.5 mm) and must stay within its outline: at most 35 mm long, about 15 mm wide.
+- The board plugs directly onto the top of the R304SB (35.1 x 23.2 x 8.5 mm) and must stay within its outline: at most 35 mm long, about 16 mm wide.
 - Five separate 1x3 female sockets on the underside at one end, in receiver order CH4, CH3, CH2, CH1, S.BUS2. USB-C at the other end, flush with the receiver's edge so the plug clears the case.
-- **The spacing between ports is not confirmed.** The user expects 2.54 mm; the R304SB-E manual drawing scales to about 2.8 mm. Measure before layout. At 2.8 mm the board becomes about 16 mm wide.
+- **Port spacing is about 2.87 mm, not 2.54 mm** (pins within a port are 2.54 mm). Estimated from a product photo and the R304SB-E manual drawing, which agree. Confirm with calipers before ordering: CH4 to S.BUS2 should be about 11.5 mm centre to centre. The board is then about 16 mm wide.
+- Estimated from the photo, about +/-0.3 mm. Distance from the antenna end of the case: signal pins 27.5 mm, GND pins 32.6 mm. Distance from the CH4-side long edge: CH4 pins 8.4 mm, S.BUS2 pins 19.9 mm, link button centre about 5 mm.
+- The signal pin is the one nearest the label. The antenna wire leaves the case at the USB-C end; keep it clear of the board and cable.
+- J2-J6 use the project footprint `PinSocket_1x03_P2.54mm_Slotted` (1.0 x 1.5 mm plated slots). Place them **2.7 mm** apart: the slots then cover true spacings from 2.54 to 2.87 mm.
+- Assembly: solder everything else first and trim the USB connector's pins. Plug the loose sockets into the unpowered receiver, put the board on, tack one pin per socket, unplug, then solder the rest.
+- The same holes also accept soldered servo leads, the fallback if the direct fit fails.
 - Other receivers connect through servo extension leads (male end into the dongle).
 - Keep the receiver's link button and LED reachable.
 
@@ -86,4 +91,4 @@ The container has no USB access, so flashing (`probe-rs`, or USB DFU on an empty
 ## Open questions
 
 - R304SB: signal level, pulse widths, behaviour on signal loss, and whether outputs stay low during the first millisecond after power-up.
-- Receiver geometry: port spacing, pin position relative to the case edges, pin length and recess depth, link button and LED position, and which side the signal pin is on.
+- Receiver geometry: caliper check of the port spacing, pin length and depth below the case top, and size of the opening around the pins.
