@@ -2,11 +2,11 @@
 
 USB-C dongle that reads servo pulses from an RC receiver and appears to the computer as a game controller. First target: Futaba 4PLS with an R304SB (T-FHSS). It must also work with other receivers, including the faster Futaba and Sanwa pulse formats.
 
-Status (2026-12-28): schematic drafted. No PCB layout or firmware yet, and nothing tested on hardware.
+Status (2026-12-28): schematic and a first routed PCB exist. Not ready to order: receiver measurements are missing. No firmware yet, and nothing tested on hardware.
 
 ## Layout
 
-- `kicad/`: the KiCad 10 project. The user edits it in the GUI: make small edits, never regenerate or overwrite the schematic. Ask the user to close or reload KiCad around edits.
+- `kicad/`: the KiCad 10 project. The user edits it in the GUI: make small edits, never regenerate or overwrite the schematic or PCB. Ask the user to close or reload KiCad around edits.
 - `component-data/datasheets/`: check electrical claims here, not from memory.
 - `claude-docker/`: container definition. Read-only inside the container, so propose changes for the user to apply.
 - Planned Rust crates: `decoder` (`no_std`, no hardware access), `simulator` (PC tests for the decoder), `firmware` (thin hardware layer).
@@ -29,6 +29,9 @@ Status (2026-12-28): schematic drafted. No PCB layout or firmware yet, and nothi
 - The signal pin is the one nearest the label. The antenna wire leaves the case at the USB-C end; keep it clear of the board and cable.
 - J2-J6 use the project footprint `PinSocket_1x03_P2.54mm_Slotted` (1.0 x 1.5 mm plated slots). Place them **2.7 mm** apart: the slots then cover true spacings from 2.54 to 2.87 mm.
 - Assembly: solder everything else first and trim the USB connector's pins. Plug the loose sockets into the unpowered receiver, put the board on, tack one pin per socket, unplug, then solder the rest.
+- PCB coordinates: x = 100 mm is the antenna end of the receiver, y = 100 mm is the board edge on the CH4 side (6.15 mm in from the case edge). Signal pins are at x = 127.5 mm, CH2 at y = 108 mm.
+- The USB4085 overhangs the board edge by 2.5 mm by design, so the PCB is 32.3 x 16 mm and starts at x = 102.5 mm. The notch clears the receiver's link button.
+- Underside parts are up to about 1.5 mm tall (SOT-23-6) and need that much gap above the receiver.
 - The same holes also accept soldered servo leads, the fallback if the direct fit fails.
 - Other receivers connect through servo extension leads (male end into the dongle).
 - Keep the receiver's link button and LED reachable.
@@ -84,6 +87,12 @@ After every schematic edit:
 
 ```
 kicad-cli sch erc --severity-all --exit-code-violations -o /tmp/erc.rpt kicad/rally-dongle.kicad_sch
+```
+
+After every PCB edit (two silkscreen warnings at the USB connector are expected):
+
+```
+kicad-cli pcb drc --severity-error --schematic-parity --exit-code-violations -o /tmp/drc.rpt kicad/rally-dongle.kicad_pcb
 ```
 
 The container has no USB access, so flashing (`probe-rs`, or USB DFU on an empty chip) and controller tests happen on the host.
