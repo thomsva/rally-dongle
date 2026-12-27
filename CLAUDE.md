@@ -13,12 +13,20 @@ Status (2026-12-28): schematic drafted. No PCB layout or firmware yet, and nothi
 
 ## Hardware rules
 
-- The dongle powers the receiver from USB 5 V. No servo, ESC or battery on J2-J5. The input protection relies on this: with 3.3 V off, an input pin may see at most 4 V. Supporting separately powered receivers needs a different input circuit.
+- The dongle powers the receiver from USB 5 V. No servo, ESC or battery on J2-J6. The input protection relies on this: with 3.3 V off, an input pin may see at most 4 V. Supporting separately powered receivers needs a different input circuit.
 - Total capacitance on the USB 5 V side (VBUS and +5V) stays at or below 10 uF.
 - Order STM32C071K8T6, not K8T6**N**: pin 20 is a supply pin on the N version.
 - Hand soldered: 0603, SOIC-8, SOT-23 and LQFP with 0.8 mm pitch are fine. Avoid leadless and finer-pitch parts.
 - Prefer KiCad's built-in symbols and footprints. Any custom ones go in `kicad/`, referenced through `${KIPRJMOD}`.
 - Schematic pages are A4.
+
+## Mechanical
+
+- The board plugs directly onto the top of the R304SB (35.1 x 23.2 x 8.5 mm) and must stay within its outline: at most 35 mm long, about 15 mm wide.
+- Five separate 1x3 female sockets on the underside at one end, in receiver order CH4, CH3, CH2, CH1, S.BUS2. USB-C at the other end, flush with the receiver's edge so the plug clears the case.
+- **The spacing between ports is not confirmed.** The user expects 2.54 mm; the R304SB-E manual drawing scales to about 2.8 mm. Measure before layout. At 2.8 mm the board becomes about 16 mm wide.
+- Other receivers connect through servo extension leads (male end into the dongle).
+- Keep the receiver's link button and LED reachable.
 
 ## Pins
 
@@ -26,21 +34,22 @@ The schematic is the authority; update this table if it changes.
 
 | Net | Pin | Notes |
 |---|---|---|
-| IN_STEERING | PA5 | TIM2_CH1. Also USART2_RX, so S.BUS stays possible |
+| IN_STEERING | PA5 | TIM2_CH1 |
 | IN_THROTTLE | PA6 | TIM3_CH1 |
-| IN_CH3 | PA2 | TIM2_CH3, optional |
-| IN_CH4 | PB0 | TIM3_CH3, optional |
+| IN_CH3 | PA2 | TIM2_CH3 |
+| IN_CH4 | PB0 | TIM3_CH3 |
+| IN_SBUS | PA3 | USART2_RX with inverted input. Receive only: never drive it. Use is optional |
 | USB_D- / USB_D+ | PA11 / PA12 | |
 | SWDIO / SWCLK | PA13 / PA14 | PA14 is also BOOT0 |
 | NRST | PF2 | |
 | BUTTON | PB3 | Active low, needs the internal pull-up |
 | LED | PB5 | Active high |
 
-Each input can use a timer channel pair (CH1+CH2 or CH3+CH4) to capture both edges in hardware.
+Each servo input can use a timer channel pair (CH1+CH2 or CH3+CH4) to capture both edges in hardware.
 
 ## Firmware rules
 
-- **Never enable internal pull-ups or pull-downs, or analog mode, on PA5, PA6, PA2 and PB0.** They receive 5 V signals, and the datasheet allows more than 4 V only with the internal pulls off (DS14693, Table 21). Use `Pull::None`; external 100k pull-downs are fitted.
+- **Never enable internal pull-ups or pull-downs, or analog mode, on PA5, PA6, PA2, PB0 and PA3.** They receive 5 V signals, and the datasheet allows more than 4 V only with the internal pulls off (DS14693, Table 21). Use `Pull::None`; external 100k pull-downs are fitted.
 - Write it in Rust with Embassy for target `thumbv6m-none-eabi`.
 - Versions that compiled together for `stm32c071k8`: Rust 1.101.0, `embassy-stm32` 0.6.0, `embassy-usb` 0.6.0, `embassy-executor` 0.10.0, `embassy-time` 0.5.1. `embassy-usb` 0.7 does not match `embassy-stm32` 0.6.
 - Add `portable-atomic` with the `critical-section` feature; Cortex-M0+ has no compare-and-swap.
@@ -77,4 +86,4 @@ The container has no USB access, so flashing (`probe-rs`, or USB DFU on an empty
 ## Open questions
 
 - R304SB: signal level, pulse widths, behaviour on signal loss, and whether outputs stay low during the first millisecond after power-up.
-- PCB: soldered leads or header, board size and mounting holes, button type.
+- Receiver geometry: port spacing, pin position relative to the case edges, pin length and recess depth, link button and LED position, and which side the signal pin is on.
