@@ -33,8 +33,11 @@ jobs:
             fi
           done
 
-      - name: Install zip
-        run: apt-get update && apt-get install -y zip
+      - name: Install tools
+        run: |
+          apt-get update
+          apt-get install -y zip python3-pip
+          pip install --break-system-packages InteractiveHtmlBom==2.13.0
 
       - name: Run ERC
         run: kicad-cli sch erc --severity-error --exit-code-violations kicad/rally-dongle.kicad_sch
@@ -66,10 +69,45 @@ jobs:
           kicad-cli sch export pdf -o "$PDF_NAME" kicad/rally-dongle.kicad_sch
           echo "PDF_NAME=$PDF_NAME" >> "$GITHUB_ENV"
 
+      # Fails if a part has no MPN (manufacturer part number) in the schematic
+      - name: Export BOM
+        env:
+          PROJECT: ${{ github.event.repository.name }}
+          VERSION: ${{ github.event.release.tag_name }}
+        run: |
+          BOM_NAME="${PROJECT}-${VERSION}-bom.csv"
+          kicad-cli sch export bom --exclude-dnp --group-by MPN --ref-range-delimiter "" \
+            --fields 'Reference,${QUANTITY},Value,Manufacturer,MPN,Footprint' \
+            --labels 'Reference,Quantity,Value,Manufacturer,MPN,Footprint' \
+            -o "$BOM_NAME" kicad/rally-dongle.kicad_sch
+          python3 - "$BOM_NAME" <<'EOF'
+          import csv, sys
+          missing = [row["Reference"] for row in csv.DictReader(open(sys.argv[1])) if not row["MPN"].strip()]
+          if missing:
+              sys.exit("::error::No MPN in the schematic for " + ",".join(missing))
+          EOF
+          echo "BOM_NAME=$BOM_NAME" >> "$GITHUB_ENV"
+
+      # Part numbers come from the schematic netlist, so the PCB need not contain them
+      - name: Export interactive BOM
+        env:
+          PROJECT: ${{ github.event.repository.name }}
+          VERSION: ${{ github.event.release.tag_name }}
+          INTERACTIVE_HTML_BOM_NO_DISPLAY: "1"
+        run: |
+          IBOM_NAME="${PROJECT}-${VERSION}-ibom"
+          kicad-cli sch export netlist -o netlist.net kicad/rally-dongle.kicad_sch
+          generate_interactive_bom --no-browser --include-tracks \
+            --extra-data-file netlist.net --extra-fields "Manufacturer,MPN" \
+            --dest-dir "$PWD" --name-format "$IBOM_NAME" kicad/rally-dongle.kicad_pcb
+          echo "IBOM_NAME=$IBOM_NAME.html" >> "$GITHUB_ENV"
+
       - name: Attach to release
         uses: softprops/action-gh-release@v2
         with:
           files: |
             ${{ env.ZIP_NAME }}
             ${{ env.PDF_NAME }}
+            ${{ env.BOM_NAME }}
+            ${{ env.IBOM_NAME }}
           fail_on_unmatched_files: true
