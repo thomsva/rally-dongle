@@ -31,8 +31,9 @@ Status (2026-12-28): schematic and PCB rev 0.3 are done and pass ERC and DRC. No
 
 - The dongle powers the receiver from USB 5 V. No servo, ESC or battery on J2-J5. The input protection relies on this: with 3.3 V off, an input pin may see at most 4 V. Supporting separately powered receivers needs a different input circuit.
 - Total capacitance on the USB 5 V side (VBUS and +5V) stays at or below 10 uF.
+- U3 (USB ESD protection) has its supply pin on +5V, after the fuse, on purpose: it then shares the rail with C1 and C2, and the fuse limits the current if U3 fails short. Do not move it back to VBUS.
 - Order STM32C071K8T6, not K8T6**N**: pin 20 is a supply pin on the N version.
-- Hand soldered: 0603, SOIC-8, SOT-23 and LQFP with 0.8 mm pitch are fine. Avoid leadless and finer-pitch parts.
+- Hand soldered: 0603, SOIC-8, SOT-23 and LQFP with 0.8 mm pitch are fine. Avoid leadless and finer-pitch parts. Exception: F1 needs hot air or a hot plate, because Bourns advises against hand soldering it.
 - Prefer KiCad's built-in symbols and footprints. Any custom ones go in `kicad/`, referenced through `${KIPRJMOD}`.
 - Schematic pages are A4.
 
@@ -46,7 +47,7 @@ Status (2026-12-28): schematic and PCB rev 0.3 are done and pass ERC and DRC. No
 - The receiver's S.BUS2 pins end up under the empty corner next to J2. Keep parts, tracks and exposed copper off the underside there.
 - The signal pin is the one nearest the label. The antenna wire leaves the case at the USB-C end; keep it clear of the board and cable.
 - J2-J5 use the project footprint `PinSocket_1x03_P2.54mm_Slotted` (1.0 x 1.5 mm plated slots). They are **2.9 mm** apart; the slots allow about 2.7 to 3.1 mm. Receivers with 2.54 mm spacing need servo leads.
-- Assembly: solder everything else first and trim the USB connector's pins. Plug the loose sockets into the unpowered receiver, put the board on, tack one pin per socket, unplug, then solder the rest.
+- Assembly: solder everything else first. The USB connector's signal pins (1.60 mm) end level with the underside of the 1.6 mm board, so there is nothing to trim: let the solder flow into the holes and check for shorts. Plug the loose sockets into the unpowered receiver, put the board on, tack one pin per socket, unplug, then solder the rest.
 - PCB coordinates: x = 100 mm is the antenna end of the receiver, y = 100 mm is the board edge on the CH4 side (6.15 mm in from the case edge). Signal pins are at x = 127.5 mm, CH4, CH3, CH2 and CH1 at y = 102.2, 105.1, 108 and 110.9 mm.
 - The USB4085 overhangs the board edge by 2.5 mm by design, so the PCB is 32.3 x 16 mm and starts at x = 102.5 mm. Corners are rounded to 1 mm. No notch: the 3.5 mm gap clears the link button.
 - Underside parts are up to about 1.5 mm tall (SOT-23-6) and need that much gap above the receiver.
