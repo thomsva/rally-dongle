@@ -1,0 +1,48 @@
+name: Release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/kicad/kicad:10.0
+      options: --user root
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Install zip
+        run: apt-get update && apt-get install -y zip
+
+      - name: Run ERC
+        run: kicad-cli sch erc --severity-all --exit-code-violations kicad/rally-dongle.kicad_sch
+
+      - name: Run DRC
+        run: kicad-cli pcb drc --severity-error --schematic-parity --exit-code-violations kicad/rally-dongle.kicad_pcb
+
+      - name: Export Gerbers
+        run: |
+          mkdir gerbers
+          kicad-cli pcb export gerbers --layers F.Cu,B.Cu,F.Mask,B.Mask,F.Paste,B.Paste,F.Silkscreen,B.Silkscreen,Edge.Cuts -o gerbers kicad/rally-dongle.kicad_pcb
+          kicad-cli pcb export drill -o gerbers kicad/rally-dongle.kicad_pcb
+
+      - name: Create versioned zip
+        env:
+          PROJECT: ${{ github.event.repository.name }}
+          VERSION: ${{ github.event.release.tag_name }}
+        run: |
+          ZIP_NAME="${PROJECT}-${VERSION}-gerbers.zip"
+          zip -r "$ZIP_NAME" gerbers
+          echo "ZIP_NAME=$ZIP_NAME" >> "$GITHUB_ENV"
+
+      - name: Attach to release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: ${{ env.ZIP_NAME }}
+          fail_on_unmatched_files: true

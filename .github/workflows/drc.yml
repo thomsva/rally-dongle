@@ -1,0 +1,18 @@
+name: DRC
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  drc:
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/kicad/kicad:10.0
+      options: --user root
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Run DRC
+        run: kicad-cli pcb drc --severity-error --schematic-parity --exit-code-violations kicad/rally-dongle.kicad_pcb

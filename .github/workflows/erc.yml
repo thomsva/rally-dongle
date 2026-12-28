@@ -1,0 +1,19 @@
+name: ERC
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  erc:
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/kicad/kicad:10.0
+      options: --user root
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Run ERC
+        run: kicad-cli sch erc --severity-all --exit-code-violations kicad/rally-dongle.kicad_sch
+        
