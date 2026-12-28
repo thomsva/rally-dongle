@@ -3,15 +3,16 @@
 [![ERC](https://github.com/thomsva/rally-dongle/actions/workflows/erc.yml/badge.svg?branch=main)](https://github.com/thomsva/rally-dongle/actions/workflows/erc.yml)
 [![DRC](https://github.com/thomsva/rally-dongle/actions/workflows/drc.yml/badge.svg?branch=main)](https://github.com/thomsva/rally-dongle/actions/workflows/drc.yml)
 
-Connects RC receiver to usb-c port on computer to use RC transmitter as game controller for car or flight games or simulators. 
-
-![3D view of the board from the USB-C end](assets/pcb_iso_3d.png)
+- Connects RC receiver to usb-c port on computer to use RC transmitter as game controller for car or flight games or simulators. 
+- Not yet built
+- Firmware in Rust. Not yet done.
 
 ## Board
 
-| Receiver end | Underside |
-|---|---|
-| ![3D view of the board from the receiver end](assets/pcb_iso_receiver_3d.png) | ![3D view of the underside](assets/pcb_iso_bottom_3d.png) |
+| | USB-C end | Receiver end |
+|---|---|---|
+| **Top** | ![3D view of the top from the USB-C end](assets/pcb_iso_3d.png) | ![3D view of the top from the receiver end](assets/pcb_iso_receiver_3d.png) |
+| **Underside** | ![3D view of the underside from the USB-C end](assets/pcb_iso_bottom_usb_3d.png) | ![3D view of the underside from the receiver end](assets/pcb_iso_bottom_3d.png) |
 
 | Top | Bottom |
 |---|---|
