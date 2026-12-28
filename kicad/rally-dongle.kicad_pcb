@@ -142,11 +142,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "CRCW06031K00FKEA"
 			(at 0 0 180)
-			(layer "F.SilkS")
+			(unlocked yes)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "b51300d2-18ba-4759-9a67-197927efa682")
+			(uuid "8626a9a0-aeb6-4ce9-adee-6c5d3a305125")
 			(effects
 				(font
 					(size 1 1)
@@ -154,9 +155,29 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ab43be7-c855-48ff-9d35-8cbe452427ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/a36d3554-cdfe-5182-b7d0-76d77f3444aa")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -218,6 +239,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J3-Pin_1)")
+			(pintype "passive")
 			(uuid "7d0dd3f0-0e8d-4a53-ad6e-de5a74909ab0")
 		)
 		(pad "2" smd roundrect
@@ -226,6 +248,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/IN_THROTTLE")
+			(pintype "passive")
 			(uuid "d3cdcedf-3899-41d3-a0d6-2da1857c3d13")
 		)
 		(embedded_fonts no)
@@ -293,11 +316,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "LTST-C191KGKT"
 			(at 0 0 180)
-			(layer "F.SilkS")
+			(unlocked yes)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "41c4e8d5-c7ba-44b6-bed4-fb404a9cfb1c")
+			(uuid "9d40dffb-1605-45a6-8af9-c6711f309802")
 			(effects
 				(font
 					(size 1 1)
@@ -305,9 +329,29 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Lite-On"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "992983f7-eb54-4d42-a9d5-8399689e6ccc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/ba19eb68-1846-58e4-81d9-d650f6724c0c")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -418,6 +462,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "K_1")
+			(pintype "passive")
 			(uuid "3e1844b3-17a2-45c2-8c8b-831abc5f8e74")
 		)
 		(pad "2" smd roundrect
@@ -426,6 +472,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(D1-A)")
+			(pinfunction "A_2")
+			(pintype "passive")
 			(uuid "9559381e-d228-406f-a226-3e50d1c58005")
 		)
 		(embedded_fonts no)
@@ -497,10 +545,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Pin* Test*")
 		(path "/cb2dbc32-2d6f-5112-bc56-ef33d255705b")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
-		(attr exclude_from_pos_files exclude_from_bom)
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -542,6 +597,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+3V3")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "a6278802-5dd2-4e99-a2c3-6ddf0d25dec5")
 		)
 		(embedded_fonts no)
@@ -598,11 +655,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "CRCW06031K00FKEA"
 			(at 0 0 180)
-			(layer "F.SilkS")
+			(unlocked yes)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "7057ed87-386a-43cf-9c07-b92350a3679c")
+			(uuid "2e34d8af-0ad0-48f3-9997-e994c70ee1c3")
 			(effects
 				(font
 					(size 1 1)
@@ -610,9 +668,29 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "22b882cf-4fbd-4e55-a3f8-258eed797aa5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/a13d7111-646b-5f5b-919b-f39a12292a8f")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -674,6 +752,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J5-Pin_1)")
+			(pintype "passive")
 			(uuid "850e1cdc-6f57-42ab-b5b6-c9404773245b")
 		)
 		(pad "2" smd roundrect
@@ -682,6 +761,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/IN_CH4")
+			(pintype "passive")
 			(uuid "83c4ea51-e43c-49a3-9cb0-068302b5abd0")
 		)
 		(embedded_fonts no)
@@ -749,11 +829,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "GCM188R71H104KA57D"
 			(at 0 0 0)
-			(layer "F.SilkS")
+			(unlocked yes)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "5997344a-fc16-4392-bba7-d9f376dd1532")
+			(uuid "2f5845c4-5274-4f17-a8b2-b101a5aa41af")
 			(effects
 				(font
 					(size 1 1)
@@ -761,9 +842,29 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e645446-74f6-4b95-b38f-14725a483602")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/62a9b75a-fb84-5eca-b2ae-6c60ae09d685")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -825,6 +926,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "passive")
 			(uuid "aeeb36f4-1ed7-4917-a53b-ccf82adee45b")
 		)
 		(pad "2" smd roundrect
@@ -833,6 +935,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "906a6679-49dc-4c1a-99d2-6aa91fa7ca75")
 		)
 		(embedded_fonts no)
@@ -904,10 +1007,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Pin* Test*")
 		(path "/284c75c0-8ee3-519f-84c7-9ce3d86c48f7")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
-		(attr exclude_from_pos_files exclude_from_bom)
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -949,6 +1059,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/NRST")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "eaabeda2-5ca3-4aca-98a3-5903b0d53224")
 		)
 		(embedded_fonts no)
@@ -1020,9 +1132,31 @@
 				)
 			)
 		)
+		(property "Manufacturer" "GCT"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43ccb7fc-39d1-41b6-bc3f-117ad2570e6b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "USB*C*Receptacle*")
 		(path "/f1e253e6-4990-5878-b5c5-da5a8c7d37f3")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "SH" "B1" "B12" "A1" "A12" "A9" "B4" "B9" "A4" "A5" "B5" "A7" "B7"
+					"A6" "B6" "A8" "B8"
+				)
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1204,6 +1338,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "GND_A1")
+			(pintype "passive")
 			(uuid "d5d1abed-55c0-4e4c-8ecb-3d0f55650e38")
 		)
 		(pad "A4" thru_hole circle
@@ -1213,6 +1349,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "VBUS")
+			(pinfunction "VBUS_A4")
+			(pintype "passive")
 			(uuid "4cdf8e66-1b07-451e-b27a-bef3086ce949")
 		)
 		(pad "A5" thru_hole circle
@@ -1222,6 +1360,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/CC1")
+			(pinfunction "CC1_A5")
+			(pintype "bidirectional")
 			(uuid "2bf64dc6-0508-40c6-b7cc-9ea40d09fde9")
 		)
 		(pad "A6" thru_hole circle
@@ -1231,6 +1371,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/USB_D+")
+			(pinfunction "D+_A6")
+			(pintype "bidirectional")
 			(uuid "4bf9ec20-1ceb-46cf-884d-60a5c8de15be")
 		)
 		(pad "A7" thru_hole circle
@@ -1240,6 +1382,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/USB_D-")
+			(pinfunction "D-_A7")
+			(pintype "bidirectional")
 			(uuid "d7ebf674-df0f-4c36-a6f1-b189dfcda32f")
 		)
 		(pad "A8" thru_hole circle
@@ -1249,6 +1393,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J1-SBU1-PadA8)")
+			(pinfunction "SBU1_A8")
+			(pintype "bidirectional+no_connect")
 			(uuid "f1582452-0c8d-49bb-8930-d4f71831f2a6")
 		)
 		(pad "A9" thru_hole circle
@@ -1258,6 +1404,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "VBUS")
+			(pinfunction "VBUS_A9")
+			(pintype "passive")
 			(uuid "5395e4b5-c839-49a8-b972-45545fa191a3")
 		)
 		(pad "A12" thru_hole circle
@@ -1267,6 +1415,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "GND_A12")
+			(pintype "passive")
 			(uuid "6b30968a-ae85-49b1-b4c6-c6f9ef22e733")
 		)
 		(pad "B1" thru_hole circle
@@ -1276,6 +1426,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "GND_B1")
+			(pintype "passive")
 			(uuid "cf727b84-7026-4966-9e25-395f4908bc89")
 		)
 		(pad "B4" thru_hole circle
@@ -1285,6 +1437,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "VBUS")
+			(pinfunction "VBUS_B4")
+			(pintype "passive")
 			(uuid "d2479034-66f9-44be-b053-ac06886183e3")
 		)
 		(pad "B5" thru_hole circle
@@ -1294,6 +1448,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/CC2")
+			(pinfunction "CC2_B5")
+			(pintype "bidirectional")
 			(uuid "505bd97e-fb93-48a7-804b-dbd185839d44")
 		)
 		(pad "B6" thru_hole circle
@@ -1303,6 +1459,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/USB_D+")
+			(pinfunction "D+_B6")
+			(pintype "bidirectional")
 			(uuid "4595bca0-037e-403f-b458-790d52dbb453")
 		)
 		(pad "B7" thru_hole circle
@@ -1312,6 +1470,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/USB_D-")
+			(pinfunction "D-_B7")
+			(pintype "bidirectional")
 			(uuid "adee3be0-540a-46e8-bbf1-37450c013af0")
 		)
 		(pad "B8" thru_hole circle
@@ -1321,6 +1481,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "unconnected-(J1-SBU2-PadB8)")
+			(pinfunction "SBU2_B8")
+			(pintype "bidirectional+no_connect")
 			(uuid "bf7657f0-d244-4a65-ba7b-4104bd63d1ce")
 		)
 		(pad "B9" thru_hole circle
@@ -1330,6 +1492,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "VBUS")
+			(pinfunction "VBUS_B9")
+			(pintype "passive")
 			(uuid "e7003680-d9be-4356-8e28-ebfd1a454039")
 		)
 		(pad "B12" thru_hole circle
@@ -1339,6 +1503,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "GND_B12")
+			(pintype "passive")
 			(uuid "244ee859-b63d-458b-8fb9-df11dd164f4f")
 		)
 		(pad "SH" thru_hole oval
@@ -1348,6 +1514,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "SHIELD_SH")
+			(pintype "passive")
 			(uuid "2520a46b-1fad-4b5e-a623-04ab31bd3b76")
 		)
 		(pad "SH" thru_hole oval
@@ -1357,6 +1525,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "SHIELD_SH")
+			(pintype "passive")
 			(uuid "8172211f-d84e-4eae-9a81-70b831724e8e")
 		)
 		(pad "SH" thru_hole oval
@@ -1366,6 +1536,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "SHIELD_SH")
+			(pintype "passive")
 			(uuid "89e330a6-14cd-4d5f-a0e3-a267e0c508ac")
 		)
 		(pad "SH" thru_hole oval
@@ -1375,6 +1547,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "SHIELD_SH")
+			(pintype "passive")
 			(uuid "6d6e5324-b382-4e93-ae17-77a1aaac0567")
 		)
 		(embedded_fonts no)
@@ -1442,11 +1616,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "CRCW06031K00FKEA"
 			(at 0 0 180)
-			(layer "F.SilkS")
+			(unlocked yes)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "130e2206-bc88-415c-bc8b-44ddef3f785b")
+			(uuid "d877709e-6667-4d1a-87e6-e8a9a7f9e75c")
 			(effects
 				(font
 					(size 1 1)
@@ -1454,9 +1629,29 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "579dee4f-4638-46c1-ac01-6e99c45e50f6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/63bf0ed8-dc58-5886-9845-f49d40e0bd71")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1518,6 +1713,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J4-Pin_1)")
+			(pintype "passive")
 			(uuid "c3c0d45d-803b-4049-8440-a30d7ed31a8b")
 		)
 		(pad "2" smd roundrect
@@ -1526,6 +1722,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/IN_CH3")
+			(pintype "passive")
 			(uuid "7db34df0-df45-4968-a35e-941f8e3111b2")
 		)
 		(embedded_fonts no)
@@ -1593,18 +1790,6 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "package/gullwing"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "050c5704-a22e-4072-b3bd-cc4f50f85a6e")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property "MPN" "STM32C071K8T6"
 			(at 0 0 90)
 			(layer "F.SilkS")
@@ -1616,9 +1801,32 @@
 				)
 			)
 		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "67624c68-c127-4b69-b15c-9b596c67cf54")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "LQFP*7x7mm*P0.8mm*")
 		(path "/7ef6804b-c47a-5585-a15a-0317eaeaee98")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "6" "20" "2" "3" "15" "16" "17" "27" "28" "29" "30" "31" "32" "1"
+					"4" "5" "7" "8" "9" "10" "11" "12" "13" "14" "18" "19" "21" "22" "23"
+					"24" "25" "26"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1942,6 +2150,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PB9-Pad1)")
+			(pinfunction "PB9_1")
+			(pintype "bidirectional+no_connect")
 			(uuid "f7803fbf-a0e9-4568-b45b-6066da867cb9")
 		)
 		(pad "2" smd roundrect
@@ -1950,6 +2160,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PC14-Pad2)")
+			(pinfunction "PC14_2")
+			(pintype "bidirectional+no_connect")
 			(uuid "57d98bfe-26c7-4c8a-ad09-cf21426b8091")
 		)
 		(pad "3" smd roundrect
@@ -1958,6 +2170,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PC15-Pad3)")
+			(pinfunction "PC15_3")
+			(pintype "bidirectional+no_connect")
 			(uuid "e5d85e71-b21b-4a3d-8e60-9b0add79f36c")
 		)
 		(pad "4" smd roundrect
@@ -1966,6 +2180,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "VDD_4")
+			(pintype "power_in")
 			(uuid "ffd96ecb-11e2-4cc4-92cd-fdf1fbb11624")
 		)
 		(pad "5" smd roundrect
@@ -1974,6 +2190,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "VSS_5")
+			(pintype "power_in")
 			(uuid "dbea2e96-1376-4327-80f6-8d5df739c4a4")
 		)
 		(pad "6" smd roundrect
@@ -1982,6 +2200,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/NRST")
+			(pinfunction "PF2_6")
+			(pintype "bidirectional")
 			(uuid "07b2f413-5a77-40fc-97bb-fd738b49b68d")
 		)
 		(pad "7" smd roundrect
@@ -1990,6 +2210,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PA0-Pad7)")
+			(pinfunction "PA0_7")
+			(pintype "bidirectional+no_connect")
 			(uuid "08d45225-2190-4077-9ac5-9f10c73f4734")
 		)
 		(pad "8" smd roundrect
@@ -1998,6 +2220,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PA1-Pad8)")
+			(pinfunction "PA1_8")
+			(pintype "bidirectional+no_connect")
 			(uuid "ee0c73a2-ec12-4f2b-b64a-b40862425da8")
 		)
 		(pad "9" smd roundrect
@@ -2006,6 +2230,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/IN_CH3")
+			(pinfunction "PA2_9")
+			(pintype "bidirectional")
 			(uuid "7441d659-9280-44e5-96ee-f9b25612b5e2")
 		)
 		(pad "10" smd roundrect
@@ -2014,6 +2240,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PA3-Pad10)")
+			(pinfunction "PA3_10")
+			(pintype "bidirectional+no_connect")
 			(uuid "dbd69e89-a250-42f0-bc9c-9aa75f5b1112")
 		)
 		(pad "11" smd roundrect
@@ -2022,6 +2250,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PA4-Pad11)")
+			(pinfunction "PA4_11")
+			(pintype "bidirectional+no_connect")
 			(uuid "c1d410ee-027f-4875-8ce1-53c34a4be7cc")
 		)
 		(pad "12" smd roundrect
@@ -2030,6 +2260,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/IN_STEERING")
+			(pinfunction "PA5_12")
+			(pintype "bidirectional")
 			(uuid "2121b218-1b1e-46f6-afa7-0407123d80d5")
 		)
 		(pad "13" smd roundrect
@@ -2038,6 +2270,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/IN_THROTTLE")
+			(pinfunction "PA6_13")
+			(pintype "bidirectional")
 			(uuid "f8bb2f16-85ec-4c5c-a331-0ca4444e8d06")
 		)
 		(pad "14" smd roundrect
@@ -2046,6 +2280,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PA7-Pad14)")
+			(pinfunction "PA7_14")
+			(pintype "bidirectional+no_connect")
 			(uuid "0cdaa433-f04d-4a37-b452-6330b40824c7")
 		)
 		(pad "15" smd roundrect
@@ -2054,6 +2290,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/IN_CH4")
+			(pinfunction "PB0_15")
+			(pintype "bidirectional")
 			(uuid "79ed623c-e019-4b4c-8435-d76738ddc12b")
 		)
 		(pad "16" smd roundrect
@@ -2062,6 +2300,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PB1-Pad16)")
+			(pinfunction "PB1_16")
+			(pintype "bidirectional+no_connect")
 			(uuid "1392bdb2-6e34-47c1-b55b-3f83925a60e1")
 		)
 		(pad "17" smd roundrect
@@ -2070,6 +2310,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PB2-Pad17)")
+			(pinfunction "PB2_17")
+			(pintype "bidirectional+no_connect")
 			(uuid "0e23d27c-5fcf-485d-bdd8-a924bc4b900c")
 		)
 		(pad "18" smd roundrect
@@ -2078,6 +2320,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PA8-Pad18)")
+			(pinfunction "PA8_18")
+			(pintype "bidirectional+no_connect")
 			(uuid "8f426290-f511-4f06-b343-c232d08cdbff")
 		)
 		(pad "19" smd roundrect
@@ -2086,6 +2330,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PA9-Pad19)")
+			(pinfunction "PA9_19")
+			(pintype "bidirectional+no_connect")
 			(uuid "c5bf2878-c4c9-4854-827d-2d5117915780")
 		)
 		(pad "20" smd roundrect
@@ -2094,6 +2340,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PC6-Pad20)")
+			(pinfunction "PC6_20")
+			(pintype "bidirectional+no_connect")
 			(uuid "d427019c-6627-4cd7-9493-62f39fb9bf1f")
 		)
 		(pad "21" smd roundrect
@@ -2102,6 +2350,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PA10-Pad21)")
+			(pinfunction "PA10_21")
+			(pintype "bidirectional+no_connect")
 			(uuid "c8236ebe-2533-4c4a-a06a-725415971fea")
 		)
 		(pad "22" smd roundrect
@@ -2110,6 +2360,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/USB_D-")
+			(pinfunction "PA11_22")
+			(pintype "bidirectional")
 			(uuid "b704698a-cb8f-42b4-ae66-d02ebd03a46e")
 		)
 		(pad "23" smd roundrect
@@ -2118,6 +2370,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/USB_D+")
+			(pinfunction "PA12_23")
+			(pintype "bidirectional")
 			(uuid "5089ddd9-3e9d-4362-b14d-d34fbd76065a")
 		)
 		(pad "24" smd roundrect
@@ -2126,6 +2380,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SWDIO")
+			(pinfunction "PA13_24")
+			(pintype "bidirectional")
 			(uuid "b2bb20e7-1b49-4527-8823-a5a1c67c8230")
 		)
 		(pad "25" smd roundrect
@@ -2134,6 +2390,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/SWCLK")
+			(pinfunction "PA14_25")
+			(pintype "bidirectional")
 			(uuid "31c72458-35be-4ffa-84b6-07535a825883")
 		)
 		(pad "26" smd roundrect
@@ -2142,6 +2400,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PA15-Pad26)")
+			(pinfunction "PA15_26")
+			(pintype "bidirectional+no_connect")
 			(uuid "79c081cc-6593-4f8d-91b3-0536d4dbdfcd")
 		)
 		(pad "27" smd roundrect
@@ -2150,6 +2410,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/BUTTON")
+			(pinfunction "PB3_27")
+			(pintype "bidirectional")
 			(uuid "61b023b9-a6bf-4bc0-8b37-a90b9ef49f3d")
 		)
 		(pad "28" smd roundrect
@@ -2158,6 +2420,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PB4-Pad28)")
+			(pinfunction "PB4_28")
+			(pintype "bidirectional+no_connect")
 			(uuid "e1f11935-687b-4a55-944b-e7df6235f66c")
 		)
 		(pad "29" smd roundrect
@@ -2166,6 +2430,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/LED")
+			(pinfunction "PB5_29")
+			(pintype "bidirectional")
 			(uuid "cf8a370d-a564-4774-ba29-af2cbf87b23e")
 		)
 		(pad "30" smd roundrect
@@ -2174,6 +2440,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PB6-Pad30)")
+			(pinfunction "PB6_30")
+			(pintype "bidirectional+no_connect")
 			(uuid "b77c5e57-8e5a-4f84-a0ad-f4e368415c01")
 		)
 		(pad "31" smd roundrect
@@ -2182,6 +2450,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PB7-Pad31)")
+			(pinfunction "PB7_31")
+			(pintype "bidirectional+no_connect")
 			(uuid "ab783c43-4f37-402c-9759-2e94cea80c80")
 		)
 		(pad "32" smd roundrect
@@ -2190,6 +2460,8 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "unconnected-(U1-PB8-Pad32)")
+			(pinfunction "PB8_32")
+			(pintype "bidirectional+no_connect")
 			(uuid "03f61271-96f8-4c30-8476-57d397cc3a40")
 		)
 		(embedded_fonts no)
@@ -2261,10 +2533,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Pin* Test*")
 		(path "/a9aa4b2d-7f34-593e-aa31-72836b358fef")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
-		(attr exclude_from_pos_files exclude_from_bom)
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -2306,6 +2585,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SWDIO")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "313023c5-3914-4fbd-a532-3cd430b0f07d")
 		)
 		(embedded_fonts no)
@@ -2362,11 +2643,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "GCM188R71H104KA57D"
 			(at 0 0 0)
-			(layer "F.SilkS")
+			(unlocked yes)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "593b5690-cd6c-4de7-89ad-3881b289b70b")
+			(uuid "0baf05bf-f293-417d-b72e-06eca4e60b16")
 			(effects
 				(font
 					(size 1 1)
@@ -2374,9 +2656,29 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cfac4ea3-49af-4cc1-b0d0-edeba546605d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/da03e4bf-16af-5f28-96d7-3b4a1a117b39")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2438,6 +2740,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/NRST")
+			(pintype "passive")
 			(uuid "42d8b307-7ef1-4218-9d32-f51a36b09e6d")
 		)
 		(pad "2" smd roundrect
@@ -2446,6 +2749,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "87bbd8ff-e9fa-41f5-9600-51c0c5239f0a")
 		)
 		(embedded_fonts no)
@@ -2517,10 +2821,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Pin* Test*")
 		(path "/846d7ca2-93f7-5d76-a52c-84ece4bb567e")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
-		(attr exclude_from_pos_files exclude_from_bom)
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -2562,6 +2873,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "/SWCLK")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "3551f0b3-43ce-4d48-bac0-67ce15925d80")
 		)
 		(embedded_fonts no)
@@ -2618,11 +2931,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "CRCW06031K00FKEA"
 			(at 0 0 180)
-			(layer "F.SilkS")
+			(unlocked yes)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "29d21531-602f-4203-a253-52de88522230")
+			(uuid "feee30c4-aa3d-4a4d-a670-e5eb31532246")
 			(effects
 				(font
 					(size 1 1)
@@ -2630,9 +2944,29 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "91d499d1-8720-4726-8a76-c967a8735abc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/50c0c18a-6e49-53e8-9f7e-5047081266c0")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2694,6 +3028,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(J2-Pin_1)")
+			(pintype "passive")
 			(uuid "20da79d6-bfcd-41e0-8af7-e705c04f2039")
 		)
 		(pad "2" smd roundrect
@@ -2702,6 +3037,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/IN_STEERING")
+			(pintype "passive")
 			(uuid "ea346a2d-3db0-42df-a5ee-11de82172351")
 		)
 		(embedded_fonts no)
@@ -2784,9 +3120,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Omron"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4db8af12-c401-4fe3-9a1b-6488f154ed6b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/baf8bf91-7a93-5815-82cd-841481311d22")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2956,6 +3311,8 @@
 			(size 0.9 1.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "/BUTTON")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "2a31a9d8-0ead-4e1e-9fc0-a904c50b303f")
 		)
 		(pad "2" smd rect
@@ -2963,6 +3320,8 @@
 			(size 0.9 1.7)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
+			(pinfunction "2_2")
+			(pintype "passive")
 			(uuid "c6e59e31-1b18-4db7-8024-ffa721e635dc")
 		)
 		(embedded_fonts no)
@@ -3030,11 +3389,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "MPN" "CRCW06031K00FKEA"
 			(at 0 0 180)
-			(layer "F.SilkS")
+			(unlocked yes)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "956e95f8-c641-41b3-9cf8-b1378db3fadf")
+			(uuid "84f5b6fd-72af-496c-9534-75af8feaba32")
 			(effects
 				(font
 					(size 1 1)
@@ -3042,9 +3402,29 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fcc25e4c-8cbb-45f8-9e6d-7e6db20a5235")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/9e3144ab-5906-5f9b-a551-a33b107faef8")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3106,6 +3486,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "/LED")
+			(pintype "passive")
 			(uuid "60889b19-91b2-4ab1-93b1-e30ae390aa96")
 		)
 		(pad "2" smd roundrect
@@ -3114,6 +3495,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
 			(net "Net-(D1-A)")
+			(pintype "passive")
 			(uuid "d93990d9-6f91-4ced-881f-7654194a8705")
 		)
 		(embedded_fonts no)
@@ -3185,10 +3567,17 @@
 				)
 			)
 		)
+		(property ki_fp_filters "Pin* Test*")
 		(path "/a8b2d1e7-f5d7-54d8-851c-38297e0a7d25")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
-		(attr exclude_from_pos_files exclude_from_bom)
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
+		(attr exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -3230,6 +3619,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "1_1")
+			(pintype "passive")
 			(uuid "d5def8f6-a554-47c7-b986-ea41000c6e58")
 		)
 		(embedded_fonts no)
@@ -3290,11 +3681,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
+		(property "MPN" "CRCW06035K10FKEA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "ff26336b-7078-4e30-b58e-6a23cea6959c")
+			(uuid "831ab522-db99-43d1-99fe-bcc4a4076106")
 			(effects
 				(font
 					(size 1 1)
@@ -3303,9 +3695,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "05982258-b06f-45c3-8004-a48599f09904")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/7e122e8a-e117-575b-9989-e3eb56cc9e1d")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3368,6 +3781,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CC2")
+			(pintype "passive")
 			(uuid "920e56de-9022-41d8-86f9-0062f88674c7")
 		)
 		(pad "2" smd roundrect
@@ -3376,6 +3790,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "8a8cd8ff-1779-4763-94a4-28bdb4d47aee")
 		)
 		(embedded_fonts no)
@@ -3447,11 +3862,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
+		(property "MPN" "CRCW06035K10FKEA"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "efcdbe0f-abf8-4e53-b956-0973f9242eaf")
+			(uuid "8a52f2dd-73c9-4ea0-bf96-07f6e57fb4ca")
 			(effects
 				(font
 					(size 1 1)
@@ -3460,9 +3876,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f776dab0-ef39-4fbb-a729-828d3bd0cd07")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/a74f7cd0-1a5a-5170-81be-dd1389ac04ed")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3525,6 +3962,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "/CC1")
+			(pintype "passive")
 			(uuid "e9f4b28b-6e80-4b23-bf2e-088a48fcaf98")
 		)
 		(pad "2" smd roundrect
@@ -3533,6 +3971,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "10dab535-e2d5-4cc8-aa92-5f23757c01d5")
 		)
 		(embedded_fonts no)
@@ -3604,11 +4043,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "connector/pin_header_socket"
-			(at 0 0 90)
-			(layer "B.SilkS")
+		(property "MPN" "SSW-103-01-T-S"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "856ed694-3be6-480c-af92-6935ef11f033")
+			(uuid "504c509e-97c5-422b-9265-5edb65997d52")
 			(effects
 				(font
 					(size 1 1)
@@ -3617,9 +4057,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "Samtec"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "453a334e-8e70-4cf2-b17f-100cd49362f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/a53d8244-6974-57ee-9d04-830082b857d6")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -3702,6 +4163,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J2-Pin_1)")
+			(pinfunction "Pin_1_1")
+			(pintype "passive")
 			(uuid "1f32ef29-3ee9-402d-816f-baaa3aab90d5")
 		)
 		(pad "2" thru_hole oval
@@ -3711,6 +4174,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+5V")
+			(pinfunction "Pin_2_2")
+			(pintype "passive")
 			(thermal_bridge_angle 45)
 			(uuid "5d943676-4c24-4ae3-b3d2-c3528c1289d4")
 		)
@@ -3721,6 +4186,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "Pin_3_3")
+			(pintype "passive")
 			(thermal_bridge_angle 45)
 			(uuid "06951616-28d4-4632-8dfb-b44db6f54e1e")
 		)
@@ -3793,19 +4260,6 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "package/gullwing"
-			(at 0 0 180)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "f92ef8d8-64ec-49a4-b79a-65a3b2d84474")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "MPN" "MCP1700T-3302E/TT"
 			(at 0 0 180)
 			(layer "B.SilkS")
@@ -3818,9 +4272,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "Microchip"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c17bcfb6-bd1a-4251-a7e4-28977d6e99f5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "SOT?23*")
 		(path "/13ea780c-1f57-569b-ab71-81cbca3cb5d9")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "3" "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4095,6 +4570,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "GND_1")
+			(pintype "power_in")
 			(uuid "76f71fa7-4fb6-4085-b7f8-1c415e533ef3")
 		)
 		(pad "2" smd roundrect
@@ -4103,6 +4580,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pinfunction "VO_2")
+			(pintype "power_out")
 			(uuid "63764b4f-f988-4eb5-95c8-f7e3b2f3e461")
 		)
 		(pad "3" smd roundrect
@@ -4111,6 +4590,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
+			(pinfunction "VI_3")
+			(pintype "power_in")
 			(uuid "f3159a6a-70e3-43f2-970c-d2542a44d271")
 		)
 		(embedded_fonts no)
@@ -4182,11 +4663,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
+		(property "MPN" "GRM188R61E475KE11D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "f63df346-9a0e-4cd0-a1be-5709f935e3b9")
+			(uuid "31ab4235-a2aa-4d86-8d43-28abd661b0c4")
 			(effects
 				(font
 					(size 1 1)
@@ -4195,9 +4677,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "33fb1071-7b65-4425-971c-dc86741b472a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/56823088-9741-5cd3-8c61-b95ff30babe4")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4260,6 +4763,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
+			(pintype "passive")
 			(uuid "7a95f29c-bc9b-4acd-a222-bf25e71974b5")
 		)
 		(pad "2" smd roundrect
@@ -4268,6 +4772,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "843a29cb-d073-491d-989e-f545fc8b3e3e")
 		)
 		(embedded_fonts no)
@@ -4339,11 +4844,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "connector/pin_header_socket"
-			(at 0 0 90)
-			(layer "B.SilkS")
+		(property "MPN" "SSW-103-01-T-S"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "df4f1607-6fea-480f-891a-e189d999ae26")
+			(uuid "adcb5ac7-59c6-45c7-8be3-207346378606")
 			(effects
 				(font
 					(size 1 1)
@@ -4352,9 +4858,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "Samtec"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c1426216-d0af-47f2-bbd2-3d5749b84698")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/b94fd66d-b89d-55b0-a439-08fd73a862b6")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -4437,6 +4964,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J4-Pin_1)")
+			(pinfunction "Pin_1_1")
+			(pintype "passive")
 			(uuid "7d1e2dff-3371-483e-9768-9bbbc1af56f5")
 		)
 		(pad "2" thru_hole oval
@@ -4446,6 +4975,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+5V")
+			(pinfunction "Pin_2_2")
+			(pintype "passive")
 			(thermal_bridge_angle 45)
 			(uuid "8caf555f-9c05-4d61-96b2-bf5b00d758b9")
 		)
@@ -4456,6 +4987,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "Pin_3_3")
+			(pintype "passive")
 			(thermal_bridge_angle 45)
 			(uuid "4131c4c5-8c45-4abf-8991-7e7cb9d2e27e")
 		)
@@ -4528,11 +5061,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
+		(property "MPN" "CRCW0603100KFKEA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "5838db9e-4398-415b-9ce9-3364c9d9f86d")
+			(uuid "abcd663b-9b54-4438-80b5-db2ad0f43968")
 			(effects
 				(font
 					(size 1 1)
@@ -4541,9 +5075,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f6118791-5be0-47ad-8587-8c31e7c4aeaa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/4302fb98-0704-5f48-8fb9-a2fd73cbd498")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4606,6 +5161,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "/IN_CH4")
+			(pintype "passive")
 			(uuid "1f130727-e852-458e-89fa-b9f8ec699394")
 		)
 		(pad "2" smd roundrect
@@ -4614,6 +5170,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "08cee9ca-2e2a-4433-9a27-abe04c01a0f5")
 		)
 		(embedded_fonts no)
@@ -4685,11 +5242,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
+		(property "MPN" "CRCW0603100KFKEA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "be7b2046-0f75-4197-9773-fbc46a89ed4c")
+			(uuid "60fd85e6-ec80-4e7c-bff8-8d240822296a")
 			(effects
 				(font
 					(size 1 1)
@@ -4698,9 +5256,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "45a08e5f-f018-46b3-bfe2-7f158ab920ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/5a962841-281b-5a93-aee1-bb3a97ac39a0")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4763,6 +5342,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "/IN_CH3")
+			(pintype "passive")
 			(uuid "31580a8e-b86d-41cb-9f64-dcb24c30284a")
 		)
 		(pad "2" smd roundrect
@@ -4771,6 +5351,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "0170d7a7-827e-4a4f-96b7-3c56ea9e5ce1")
 		)
 		(embedded_fonts no)
@@ -4842,19 +5423,6 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "package/gullwing"
-			(at 0 0 180)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "3006e9c1-5318-4fec-bcb0-e667b0f1ce13")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property "MPN" "USBLC6-2SC6"
 			(at 0 0 180)
 			(layer "B.SilkS")
@@ -4867,9 +5435,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "STMicroelectronics"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ba5c582d-689b-47e3-9ea9-604cc11b172e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "SOT?23*")
 		(path "/0387a5cd-688c-56f8-a13e-f074231f2bf6")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "5" "2" "6" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5094,6 +5683,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "/USB_D-")
+			(pinfunction "I/O1_1")
+			(pintype "passive")
 			(uuid "0162efc3-bfcb-4b31-a269-c025c8c2314d")
 		)
 		(pad "2" smd roundrect
@@ -5102,6 +5693,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pinfunction "GND_2")
+			(pintype "passive")
 			(uuid "5a261cfe-843f-4000-81ce-a390c0ac7129")
 		)
 		(pad "3" smd roundrect
@@ -5110,6 +5703,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "/USB_D+")
+			(pinfunction "I/O2_3")
+			(pintype "passive")
 			(uuid "3b7421e7-471b-46da-9c7e-d53ba6122dfc")
 		)
 		(pad "4" smd roundrect
@@ -5118,6 +5713,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "/USB_D+")
+			(pinfunction "I/O2_4")
+			(pintype "passive")
 			(uuid "edbc8cd0-6e32-4fad-97d8-95225db109d0")
 		)
 		(pad "5" smd roundrect
@@ -5126,6 +5723,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "VBUS")
+			(pinfunction "VBUS_5")
+			(pintype "passive")
 			(uuid "70f8b9e5-49b6-4856-acca-bdeb05c99bfd")
 		)
 		(pad "6" smd roundrect
@@ -5134,6 +5733,8 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "/USB_D-")
+			(pinfunction "I/O1_6")
+			(pintype "passive")
 			(uuid "a1dc1953-44dc-4e28-bc94-6879bfd30878")
 		)
 		(embedded_fonts no)
@@ -5205,11 +5806,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "connector/pin_header_socket"
-			(at 0 0 90)
-			(layer "B.SilkS")
+		(property "MPN" "SSW-103-01-T-S"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "81aede2d-27a5-452f-8c4a-d15146d6eaa9")
+			(uuid "6d86ff14-6a61-4059-aa51-5bce20221b6e")
 			(effects
 				(font
 					(size 1 1)
@@ -5218,9 +5820,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "Samtec"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bc5b5507-22c8-4121-afb9-110a96fc7a01")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/d928e308-9b04-5803-ade9-86accc9fd5e0")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -5303,6 +5926,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J5-Pin_1)")
+			(pinfunction "Pin_1_1")
+			(pintype "passive")
 			(uuid "0a0cb882-5343-4e2e-a58a-f8fd81f4f920")
 		)
 		(pad "2" thru_hole oval
@@ -5312,6 +5937,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+5V")
+			(pinfunction "Pin_2_2")
+			(pintype "passive")
 			(thermal_bridge_angle 45)
 			(uuid "e8f07cc4-deeb-4005-905a-c076a29ba726")
 		)
@@ -5322,6 +5949,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "Pin_3_3")
+			(pintype "passive")
 			(thermal_bridge_angle 45)
 			(uuid "16e0e852-b8a4-4713-bda2-851a78dbd7e9")
 		)
@@ -5394,11 +6023,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
+		(property "MPN" "GRM188R61E475KE11D"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "b9f7f53e-a74a-4565-8c33-2e75552d62b8")
+			(uuid "c59e23ee-605b-4eaa-b26b-ee75a7797bd4")
 			(effects
 				(font
 					(size 1 1)
@@ -5407,9 +6037,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c9fc7086-e6d5-4052-b68b-44cfbcf25aff")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/6af19726-6f33-57d7-a162-23a67d525248")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5472,6 +6123,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "passive")
 			(uuid "73dde21f-74b5-4184-bbfc-6ef5caeab2cd")
 		)
 		(pad "2" smd roundrect
@@ -5480,6 +6132,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "459fa28b-9abe-4110-965a-e75e8f9d8403")
 		)
 		(embedded_fonts no)
@@ -5514,7 +6167,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "4.7uF"
 			(at 0 -1.43 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -5551,11 +6204,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "B.SilkS")
+		(property "MPN" "GRM188R61E475KE11D"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "1227b249-a4ad-408e-8a18-30ae68be16c7")
+			(uuid "5caa94b8-b4ca-4be2-9ff5-a820d4ddd4a9")
 			(effects
 				(font
 					(size 1 1)
@@ -5564,9 +6218,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4684ea76-43f7-4ee7-8a25-58b7afcf359f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/9f8fc0be-7afc-5a21-a170-d63a7f99453a")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5629,6 +6304,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "+3V3")
+			(pintype "passive")
 			(uuid "3bbe815d-a947-4040-9319-281354823fb5")
 		)
 		(pad "2" smd roundrect
@@ -5637,6 +6313,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "54916a84-fab0-4c9d-8e6d-dd9c61cdc222")
 		)
 		(embedded_fonts no)
@@ -5708,20 +6385,7 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "e1ab6f03-f8a9-4aed-b70e-337666bfdedc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(property "MPN" "MF-FSMF035X"
+		(property "MPN" "MF-FSMF035X-2"
 			(at 0 0 180)
 			(layer "B.SilkS")
 			(hide yes)
@@ -5733,9 +6397,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "Bourns"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "268b0e0e-bbf4-421d-a252-b3916292638d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "*polyfuse* *PTC*")
 		(path "/e6982c7b-4526-563e-9df0-ce9225bff4fd")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5798,6 +6483,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "VBUS")
+			(pintype "passive")
 			(uuid "87d6eaab-434c-4503-9f2d-f4dd046ba568")
 		)
 		(pad "2" smd roundrect
@@ -5806,6 +6492,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
+			(pintype "passive")
 			(uuid "327b6bba-d95d-4a51-8689-4746450c2780")
 		)
 		(embedded_fonts no)
@@ -5877,11 +6564,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
+		(property "MPN" "CRCW0603100KFKEA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "1d4efaad-bbcf-4e6b-8ed5-518961d790da")
+			(uuid "81262eec-4bf5-4994-a085-5c50f835be21")
 			(effects
 				(font
 					(size 1 1)
@@ -5890,9 +6578,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0ccc5a80-5a3f-41d5-ae7c-51f1f29931b5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/8653899f-6fa2-568f-93ae-4b76cc1dd563")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5955,6 +6664,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "/IN_STEERING")
+			(pintype "passive")
 			(uuid "047485df-72fd-4fd6-8637-c0fbf315abf6")
 		)
 		(pad "2" smd roundrect
@@ -5963,6 +6673,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "3fb1aa3a-e069-4814-bf83-c11f098751c3")
 		)
 		(embedded_fonts no)
@@ -6034,11 +6745,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
+		(property "MPN" "CRCW0603100KFKEA"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "4cff5d73-821d-4c0a-b124-a1b3f63dd147")
+			(uuid "251dee3c-8f46-4a35-a3ec-58df0adaf3bc")
 			(effects
 				(font
 					(size 1 1)
@@ -6047,9 +6759,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "Vishay"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9013d533-58db-4e0f-a217-41b246b0b258")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "R_*")
 		(path "/89a0d4eb-727c-5189-a032-716a099c06b4")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6112,6 +6845,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "/IN_THROTTLE")
+			(pintype "passive")
 			(uuid "0ad83c2e-577b-420b-9749-2e2159232fbb")
 		)
 		(pad "2" smd roundrect
@@ -6120,6 +6854,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "3aa99459-98a5-496c-b6ed-4e19dfa02ca9")
 		)
 		(embedded_fonts no)
@@ -6191,11 +6926,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "connector/pin_header_socket"
-			(at 0 0 90)
-			(layer "B.SilkS")
+		(property "MPN" "SSW-103-01-T-S"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "a898896e-a146-445b-a482-343614b7d6ea")
+			(uuid "d9bd1f1b-e110-4cf1-8557-9cfae2dd4bc5")
 			(effects
 				(font
 					(size 1 1)
@@ -6204,9 +6940,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "Samtec"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4c0d7f10-c375-4fac-8ffa-3f5ed15b159d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/ccba0372-83c1-566f-a904-9b611704206a")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
@@ -6289,6 +7046,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "Net-(J3-Pin_1)")
+			(pinfunction "Pin_1_1")
+			(pintype "passive")
 			(uuid "aba5272d-e22a-4ff3-92a1-ba3557bda446")
 		)
 		(pad "2" thru_hole oval
@@ -6298,6 +7057,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+5V")
+			(pinfunction "Pin_2_2")
+			(pintype "passive")
 			(thermal_bridge_angle 45)
 			(uuid "72cd2f99-dbc8-4060-bb15-c37a200e0b7f")
 		)
@@ -6308,6 +7069,8 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "GND")
+			(pinfunction "Pin_3_3")
+			(pintype "passive")
 			(thermal_bridge_angle 45)
 			(uuid "746d059b-5ed7-4dfb-84ca-360fe0011180")
 		)
@@ -6343,7 +7106,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "100nF"
 			(at 0 -1.43 270)
 			(layer "B.Fab")
 			(hide yes)
@@ -6380,11 +7143,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "B.SilkS")
+		(property "MPN" "GCM188R71H104KA57D"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "f92b016a-4ffd-4ce1-b466-1229807eecb0")
+			(uuid "b5139b5c-f741-46ad-9f9b-71d96d00a8c5")
 			(effects
 				(font
 					(size 1 1)
@@ -6393,9 +7157,30 @@
 				(justify mirror)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "43066552-01d4-4f81-9e19-30a01dcadeaa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property ki_fp_filters "C_*")
 		(path "/69ad4cc9-162f-5d35-886a-519d8dc63c16")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6458,6 +7243,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "+5V")
+			(pintype "passive")
 			(uuid "014eb3e5-b7a1-4251-a944-675591cfdf4b")
 		)
 		(pad "2" smd roundrect
@@ -6466,6 +7252,7 @@
 			(layers "B.Cu" "B.Mask" "B.Paste")
 			(roundrect_rratio 0.25)
 			(net "GND")
+			(pintype "passive")
 			(uuid "58e5a759-51e6-4a96-8693-5d84d01bdbbf")
 		)
 		(embedded_fonts no)
@@ -6564,42 +7351,6 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "5cde053e-dfb7-4363-b74b-720a19cf8031")
-	)
-	(gr_text "S"
-		(at 127.5 113 0)
-		(layer "B.SilkS")
-		(uuid "46ed185f-02e0-446a-9e70-ebe4bcebbf11")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.13)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "+"
-		(at 130.04 113 0)
-		(layer "B.SilkS")
-		(uuid "bea7923c-6e52-4e16-bfa7-855bb30abbf5")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.13)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "-"
-		(at 132.58 113 0)
-		(layer "B.SilkS")
-		(uuid "55504db7-4c0c-4d65-a866-8fe907b28d9e")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.13)
-			)
-			(justify mirror)
-		)
 	)
 	(gr_text "3V"
 		(at 112.85 102.4 0)
@@ -6757,6 +7508,42 @@
 				(bold yes)
 			)
 			(justify right bottom)
+		)
+	)
+	(gr_text "S"
+		(at 127.5 113 0)
+		(layer "B.SilkS")
+		(uuid "46ed185f-02e0-446a-9e70-ebe4bcebbf11")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.13)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "+"
+		(at 130.04 113 0)
+		(layer "B.SilkS")
+		(uuid "bea7923c-6e52-4e16-bfa7-855bb30abbf5")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.13)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "-"
+		(at 132.58 113 0)
+		(layer "B.SilkS")
+		(uuid "55504db7-4c0c-4d65-a866-8fe907b28d9e")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.13)
+			)
+			(justify mirror)
 		)
 	)
 	(segment
