@@ -84,10 +84,11 @@ render() {
 render pcb_top --side top
 render pcb_bottom --side bottom
 
-# 3D views with components: USB end, receiver end, underside
+# 3D views with components: top and underside, each from the USB end and the receiver end
 render pcb_iso_3d --rotate 325,0,45 --perspective --quality user
 render pcb_iso_receiver_3d --rotate 325,0,225 --perspective --quality user
 render pcb_iso_bottom_3d --rotate 145,0,45 --perspective --quality user
+render pcb_iso_bottom_usb_3d --rotate 145,0,225 --perspective --quality user
 
 # Copper images, all seen from the top (the back is not mirrored):
 #   pcb_copper_F.png, pcb_copper_B.png, ... one per copper layer
