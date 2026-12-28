@@ -7,7 +7,7 @@
 	(title_block
 		(title "Rally dongle")
 		(date "2026-12-28")
-		(rev "0.2")
+		(rev "0.3")
 		(comment 1 "RC receiver to USB gamepad")
 	)
 	(lib_symbols
@@ -4199,7 +4199,7 @@
 		)
 		(uuid "73e1a9f6-e069-5fef-86db-1cea930d7bad")
 	)
-	(text "Receiver only: do not connect a servo,\nESC or battery to J2-J6.\n\nJ2-J6: 1 = signal, 2 = +5V, 3 = GND.\nFit them on the underside, in receiver\norder: CH4, CH3, CH2, CH1, S.BUS2.\n\nSignal inputs accept 5V while 3.3V is on.\nKeep analog mode and internal\npull-ups/downs off on them.\n\nS.BUS2 is receive only (inverted serial).\n\nThe button uses the internal pull-up.\n\nAn empty chip starts its USB bootloader,\nso the first programming can use USB."
+	(text "Receiver only: do not connect a servo,\nESC or battery to J2-J5.\n\nJ2-J5: 1 = signal, 2 = +5V, 3 = GND.\nFit them on the underside, in receiver\norder: CH4, CH3, CH2, CH1.\n\nSignal inputs accept 5V while 3.3V is on.\nKeep analog mode and internal\npull-ups/downs off on them.\n\nThe button uses the internal pull-up.\n\nAn empty chip starts its USB bootloader,\nso the first programming can use USB."
 		(exclude_from_sim no)
 		(at 231.14 93.98 0)
 		(effects
@@ -4294,12 +4294,6 @@
 		(uuid "60772f97-5dd1-5172-a93f-760f7a8dc36f")
 	)
 	(junction
-		(at 63.5 180.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7e676945-e307-5b0e-9507-9892bd4cac47")
-	)
-	(junction
 		(at 119.38 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4346,6 +4340,10 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd41e037-7822-5921-b283-e503019c7338")
+	)
+	(no_connect
+		(at 175.26 101.6)
+		(uuid "9195183e-9172-4f8a-a0ca-7a8feae1e661")
 	)
 	(no_connect
 		(at 154.94 99.06)
@@ -4479,16 +4477,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 185.42) (xy 33.02 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a6368af-2ac0-5904-a969-052fecc1df07")
-	)
-	(wire
-		(pts
 			(xy 175.26 129.54) (xy 179.07 129.54)
 		)
 		(stroke
@@ -4616,16 +4604,6 @@
 			(type default)
 		)
 		(uuid "277f1280-e032-5e93-b1d0-9580bf075207")
-	)
-	(wire
-		(pts
-			(xy 54.61 180.34) (xy 63.5 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e3c39bf-bdef-51e0-a339-7abb117cc99e")
 	)
 	(wire
 		(pts
@@ -4819,16 +4797,6 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 180.34) (xy 46.99 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ff552e6-90f7-59c4-bdeb-b8a832488874")
-	)
-	(wire
-		(pts
 			(xy 30.48 109.22) (xy 33.02 109.22)
 		)
 		(stroke
@@ -4846,26 +4814,6 @@
 			(type default)
 		)
 		(uuid "5149d274-22cc-5d42-8444-4c831b15967e")
-	)
-	(wire
-		(pts
-			(xy 30.48 182.88) (xy 33.02 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "58083d46-76b8-5e0c-a573-0043b8d5297e")
-	)
-	(wire
-		(pts
-			(xy 63.5 180.34) (xy 63.5 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e3af72d-52e7-519a-b41f-40a3b62aa4b5")
 	)
 	(wire
 		(pts
@@ -4926,16 +4874,6 @@
 			(type default)
 		)
 		(uuid "67c69576-692e-556c-8f14-f7d6ecaac9d9")
-	)
-	(wire
-		(pts
-			(xy 33.02 185.42) (xy 33.02 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "68fbb831-00a2-5eb2-92ea-d9a61b4ebfa5")
 	)
 	(wire
 		(pts
@@ -5116,16 +5054,6 @@
 			(type default)
 		)
 		(uuid "96cad5f5-728f-58ca-b9fc-c64850fd993a")
-	)
-	(wire
-		(pts
-			(xy 175.26 101.6) (xy 179.07 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9bff8b13-ebd5-5223-bfab-79eca95a80f5")
 	)
 	(wire
 		(pts
@@ -5319,16 +5247,6 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 180.34) (xy 68.58 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dfb5cddd-e460-50e5-a5ff-bcf590abc189")
-	)
-	(wire
-		(pts
 			(xy 63.5 161.29) (xy 63.5 163.83)
 		)
 		(stroke
@@ -5446,16 +5364,6 @@
 			(type default)
 		)
 		(uuid "fbfcbb81-2361-5573-92cf-592f726880b4")
-	)
-	(label "IN_SBUS"
-		(at 68.58 180.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "032772d5-20fb-5516-8143-3a58315f45e1")
 	)
 	(label "CC2"
 		(at 72.39 73.66 0)
@@ -5656,16 +5564,6 @@
 			(justify right bottom)
 		)
 		(uuid "ce6e49d4-2e71-524b-af1d-f8b5e2c235b9")
-	)
-	(label "IN_SBUS"
-		(at 179.07 101.6 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "cfebd938-a322-51ce-bb04-f842224b2444")
 	)
 	(label "IN_THROTTLE"
 		(at 179.07 109.22 0)
@@ -6233,83 +6131,6 @@
 			(project "rally-dongle"
 				(path "/d614c896-84eb-4330-8030-0b7fbd00f391"
 					(reference "#FLG01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 63.5 190.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "13a05b1f-a1e2-5e12-927e-83fbb6387b9a")
-		(property "Reference" "#PWR038"
-			(at 63.5 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 63.5 195.58 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 63.5 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 190.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b7ea20ba-9eb9-52e1-9504-002159fe1abb")
-		)
-		(instances
-			(project "rally-dongle"
-				(path "/d614c896-84eb-4330-8030-0b7fbd00f391"
-					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -6947,87 +6768,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 63.5 186.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "32848e7e-e511-553c-9669-9e256ed785a2")
-		(property "Reference" "R13"
-			(at 66.675 185.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100k"
-			(at 66.675 187.96 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 63.5 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 63.5 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 63.5 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "393337a7-14fc-507b-9035-da4bb1aa2664")
-		)
-		(pin "2"
-			(uuid "c52e6774-7b99-5002-aced-bef974ad0b8b")
-		)
-		(instances
-			(project "rally-dongle"
-				(path "/d614c896-84eb-4330-8030-0b7fbd00f391"
-					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 63.5 171.45 0)
 		(unit 1)
@@ -7413,83 +7153,6 @@
 			(project "rally-dongle"
 				(path "/d614c896-84eb-4330-8030-0b7fbd00f391"
 					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 33.02 186.69 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "53134531-8a59-579a-a140-21f6d8ca283d")
-		(property "Reference" "#PWR037"
-			(at 33.02 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 33.02 191.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 33.02 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 33.02 186.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "93ed1e33-8076-5589-8b93-ad4c08d311e0")
-		)
-		(instances
-			(project "rally-dongle"
-				(path "/d614c896-84eb-4330-8030-0b7fbd00f391"
-					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -7974,89 +7637,6 @@
 			(project "rally-dongle"
 				(path "/d614c896-84eb-4330-8030-0b7fbd00f391"
 					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 25.4 182.88 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6b3680e0-846c-5e54-83fe-947efe99af97")
-		(property "Reference" "J6"
-			(at 25.4 175.26 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "S.BUS2"
-			(at 25.4 189.23 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "rally-dongle:PinSocket_1x03_P2.54mm_Slotted"
-			(at 25.4 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 25.4 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Female socket on the underside, plugs onto the receiver pins: 1 signal, 2 +5V, 3 GND"
-			(at 25.4 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2edcec87-41c7-5014-9faf-86794e2645a4")
-		)
-		(pin "2"
-			(uuid "1bdd864e-15b3-5271-a14f-cd15603fa712")
-		)
-		(pin "3"
-			(uuid "a1461ad7-acb3-555c-a3e4-01bf5d493665")
-		)
-		(instances
-			(project "rally-dongle"
-				(path "/d614c896-84eb-4330-8030-0b7fbd00f391"
-					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -11393,85 +10973,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 33.02 182.88 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e323fa80-9fd1-511f-8609-18fbd2a6ef33")
-		(property "Reference" "#PWR036"
-			(at 33.02 182.88 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "+5V"
-			(at 36.83 182.88 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 33.02 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 33.02 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0ed46d41-eb9f-5ad6-8270-e9ad00d87681")
-		)
-		(instances
-			(project "rally-dongle"
-				(path "/d614c896-84eb-4330-8030-0b7fbd00f391"
-					(reference "#PWR036")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 256.54 68.58 0)
 		(unit 1)
@@ -11543,85 +11044,6 @@
 			(project "rally-dongle"
 				(path "/d614c896-84eb-4330-8030-0b7fbd00f391"
 					(reference "#PWR019")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 50.8 180.34 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e521563e-a3b1-53a2-80bd-db51e4459539")
-		(property "Reference" "R12"
-			(at 50.8 175.26 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1k"
-			(at 50.8 177.8 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 50.8 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 50.8 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 50.8 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3be388a0-911c-55ae-a6cb-03295d6b0207")
-		)
-		(pin "2"
-			(uuid "749df9a4-2ac3-546d-8e14-72c42a4d80a7")
-		)
-		(instances
-			(project "rally-dongle"
-				(path "/d614c896-84eb-4330-8030-0b7fbd00f391"
-					(reference "R12")
 					(unit 1)
 				)
 			)
