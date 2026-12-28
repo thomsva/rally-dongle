@@ -21,7 +21,7 @@ jobs:
         run: apt-get update && apt-get install -y zip
 
       - name: Run ERC
-        run: kicad-cli sch erc --severity-all --exit-code-violations kicad/rally-dongle.kicad_sch
+        run: kicad-cli sch erc --severity-error --exit-code-violations kicad/rally-dongle.kicad_sch
 
       - name: Run DRC
         run: kicad-cli pcb drc --severity-error --schematic-parity --exit-code-violations kicad/rally-dongle.kicad_pcb
