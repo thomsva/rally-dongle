@@ -2,3 +2,27 @@
 
 [![ERC](https://github.com/thomsva/rally-dongle/actions/workflows/erc.yml/badge.svg?branch=main)](https://github.com/thomsva/rally-dongle/actions/workflows/erc.yml)
 [![DRC](https://github.com/thomsva/rally-dongle/actions/workflows/drc.yml/badge.svg?branch=main)](https://github.com/thomsva/rally-dongle/actions/workflows/drc.yml)
+
+![3D view of the board from the USB-C end](assets/pcb_iso_3d.png)
+
+## Board
+
+| Receiver end | Underside |
+|---|---|
+| ![3D view of the board from the receiver end](assets/pcb_iso_receiver_3d.png) | ![3D view of the underside](assets/pcb_iso_bottom_3d.png) |
+
+| Top | Bottom |
+|---|---|
+| ![Top of the board](assets/pcb_top.png) | ![Bottom of the board](assets/pcb_bottom.png) |
+
+## Copper
+
+Both layers seen through the board from the top: front copper in red, back copper in blue.
+
+![See-through view of both copper layers, pads and silkscreen](assets/pcb_overlay.png)
+
+| Front copper | Back copper (seen from the top) |
+|---|---|
+| ![Front copper layer](assets/pcb_copper_F.png) | ![Back copper layer](assets/pcb_copper_B.png) |
+
+The images are generated with `./generate_assets.sh`.
