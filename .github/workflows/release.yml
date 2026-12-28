@@ -17,6 +17,22 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
+      # Tag v0.3 or v0.3-test needs revision 0.3 in both title blocks
+      - name: Check version
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          VERSION="${TAG#v}"
+          VERSION="${VERSION%%-*}"
+          for FILE in kicad/rally-dongle.kicad_sch kicad/rally-dongle.kicad_pcb; do
+            REV=$(sed -n 's/^[[:space:]]*(rev "\(.*\)")$/\1/p' "$FILE" | head -n 1)
+            echo "$FILE: revision '$REV', tag $TAG"
+            if [ "$REV" != "$VERSION" ]; then
+              echo "::error::Revision '$REV' in $FILE does not match tag $TAG"
+              exit 1
+            fi
+          done
+
       - name: Install zip
         run: apt-get update && apt-get install -y zip
 
@@ -41,8 +57,19 @@ jobs:
           zip -r "$ZIP_NAME" gerbers
           echo "ZIP_NAME=$ZIP_NAME" >> "$GITHUB_ENV"
 
+      - name: Export schematic PDF
+        env:
+          PROJECT: ${{ github.event.repository.name }}
+          VERSION: ${{ github.event.release.tag_name }}
+        run: |
+          PDF_NAME="${PROJECT}-${VERSION}-schematic.pdf"
+          kicad-cli sch export pdf -o "$PDF_NAME" kicad/rally-dongle.kicad_sch
+          echo "PDF_NAME=$PDF_NAME" >> "$GITHUB_ENV"
+
       - name: Attach to release
         uses: softprops/action-gh-release@v2
         with:
-          files: ${{ env.ZIP_NAME }}
+          files: |
+            ${{ env.ZIP_NAME }}
+            ${{ env.PDF_NAME }}
           fail_on_unmatched_files: true

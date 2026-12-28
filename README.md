@@ -7,6 +7,8 @@
 - Not yet built
 - Firmware in Rust. Not yet done.
 
+The schematic (PDF) and Gerber files for each version are on the [releases page](https://github.com/thomsva/rally-dongle/releases).
+
 ## Board
 
 | | USB-C end | Receiver end |
