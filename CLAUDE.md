@@ -12,6 +12,7 @@ Status (2026-12-28): schematic and a first routed PCB exist. Not ready to order:
    - Size of the opening around the pins, and pins to the case edges (compare with 27.5, 32.6 and 8.4 mm below).
 2. The user prints the board 1:1 and lays it on the receiver.
 3. Correct positions if needed, then tidy the autorouted tracks: fewer underside tracks below U1 and around the USB lines, so the ground there is less broken up.
+   - Also reorder the programming pads (2.0 mm pitch) from 3V, IO, CK, RS, G to **3V, CK, G, IO, RS**: ST's Nucleo/Discovery SWD order without SWO. It should remove the SWCLK detour under U1. Move the pads and their silkscreen labels in the PCB only; the schematic does not change. Not test-routed yet: check the clearance to the USB tracks.
 4. The user scopes the receiver outputs (see Open questions).
 5. Check the slot and 0.15 mm clearance rules of the chosen PCB maker, then make the manufacturing files.
 6. Write the decoder and simulator. This does not depend on the hardware steps.
