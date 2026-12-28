@@ -7,7 +7,7 @@
 - Not yet built
 - Firmware in Rust. Not yet done.
 
-The schematic (PDF) and Gerber files for each version are on the [releases page](https://github.com/thomsva/rally-dongle/releases).
+The schematic (PDF) and Gerber files for each version are on the [releases page](https://github.com/thomsva/rally-dongle/releases). For the latest release there is also a BOM (bill of materials) in .csv and in .html format. The .csv version can be uploaded to electronics store like mouser to add all parts to a saved BOM and then shopping cart. 
 
 ## Board
 
