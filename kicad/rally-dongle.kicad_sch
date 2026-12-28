@@ -5765,7 +5765,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/../component-data/datasheets/DS_cd00050750.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../component-data/datasheets/st-usblc6-2.pdf"
 			(at 74.93 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6189,7 +6189,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/../component-data/datasheets/MCP1700_Data_Sheet_20001826F.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../component-data/datasheets/microchip-mcp1700.pdf"
 			(at 149.86 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -8062,7 +8062,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/../component-data/datasheets/DS_stm32c071k8.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../component-data/datasheets/st-stm32c071k8.pdf"
 			(at 165.1 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -11619,7 +11619,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/../component-data/datasheets/bourns_ptc_resettable_fuse.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../component-data/datasheets/bourns-mf-fsmf.pdf"
 			(at 109.22 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -11799,7 +11799,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${KIPRJMOD}/../component-data/datasheets/GCT_usb4085.pdf"
+		(property "Datasheet" "${KIPRJMOD}/../component-data/datasheets/gct-usb4085.pdf"
 			(at 38.1 57.15 0)
 			(hide yes)
 			(show_name no)
