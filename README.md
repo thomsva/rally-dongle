@@ -3,6 +3,8 @@
 [![ERC](https://github.com/thomsva/rally-dongle/actions/workflows/erc.yml/badge.svg?branch=main)](https://github.com/thomsva/rally-dongle/actions/workflows/erc.yml)
 [![DRC](https://github.com/thomsva/rally-dongle/actions/workflows/drc.yml/badge.svg?branch=main)](https://github.com/thomsva/rally-dongle/actions/workflows/drc.yml)
 
+Connects RC receiver to usb-c port on computer to use RC transmitter as game controller for car or flight games or simulators. 
+
 ![3D view of the board from the USB-C end](assets/pcb_iso_3d.png)
 
 ## Board
