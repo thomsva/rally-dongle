@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "0.3"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -686,13 +686,18 @@
       {
         "filename": "rally-dongle.kicad_sch",
         "name": "rally-dongle",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "d614c896-84eb-4330-8030-0b7fbd00f391"
       }
     ],
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "d614c896-84eb-4330-8030-0b7fbd00f391",
+      "rally-dongle"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
