@@ -8,7 +8,8 @@
 	)
 	(paper "A4")
 	(title_block
-		(rev "0.4")
+		(date "2026-12-29")
+		(rev "0.4.1")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -7924,14 +7925,6 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "a8d1b042-38d0-463b-8193-1c1879da2be5")
-	)
-	(via
-		(at 129.54 115.189)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "aa670677-b1e7-41b7-afc2-53ffb36c6799")
 	)
 	(via
 		(at 124.46 115.189)
