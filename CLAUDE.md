@@ -122,6 +122,14 @@ The container also lacks KiCad's 3D models, so renders made there show a bare bo
 
 The container has no USB access, so flashing (`probe-rs`, or USB DFU on an empty chip) and controller tests happen on the host.
 
+## Container to do
+
+`claude-docker/` is read-only in the container, so the user applies these.
+
+- [ ] Add `probe-rs` to the Dockerfile. Version 0.32.0 runs in the container without extra packages and lists the STM32C071K8. Archive: `https://github.com/probe-rs/probe-rs/releases/download/v0.32.0/probe-rs-tools-x86_64-unknown-linux-gnu.tar.xz`, SHA-256 `c2ccc46049e52a5d403ef212078cd637ecda55b662708327960558f83e851ff5`. Put the `probe-rs` binary in `/usr/local/bin`.
+- [ ] Start the container with `--device-cgroup-rule='c 189:* rw'` (in the shared claude-docker scripts).
+- [ ] When the ordered STLINK-V3MINIE arrives: check its ID with `lsusb`, then test `claude-docker/usb-allow.sh` and `probe-rs list`. The script is untested on hardware.
+
 ## Equipment
 
 The user has an oscilloscope and a small logic analyser (no experience with it yet), and may buy an ST-Link. A NUCLEO-C071RB would allow firmware tests before the PCB exists; it is not confirmed that it can program an external board.
