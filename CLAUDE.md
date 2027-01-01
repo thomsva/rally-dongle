@@ -55,7 +55,7 @@ Status (2026-12-28): schematic and PCB rev 0.3 are done and pass ERC and DRC. No
 - Other receivers connect through servo extension leads (male end into the dongle).
 - Keep the R304SB's link button and LED reachable.
 - Futaba R2006GS (air, 43.1 x 25 x 8.8 mm): from the manual drawing, the board should also fit directly, but in reversed order (J5 to J2 = CH1 to CH4), and it covers the link button and LED. Link it through a servo lead first. Port spacing not measured. Its manual asks for 4.8-7.4 V, so check it on USB power after the fuse.
-- Programming pads, 2.0 mm pitch: 3V, CK, G, IO, RS (ST's Nucleo order without SWO). On the STLINK-V3MINIE's 14-pin 1.27 mm connector these are pins 3, 6, 5, 4 and 12. Its 3V pin only senses, so power the dongle from USB.
+- Programming pads J6, 2.0 mm pitch, pin 1 square: 3V, CK, G, IO, RS (ST's Nucleo order without SWO). One part, meant for reuse in other projects: symbol `SWD_Pads_1x05` in `kicad/rally-dongle.kicad_sym`, footprint `SWD_Pads_1x05_P2.00mm` in `kicad/rally-dongle.pretty`. Keep both free of project-specific details. On the STLINK-V3MINIE's 14-pin 1.27 mm connector these are pins 3, 6, 5, 4 and 12. Its 3V pin only senses, so power the dongle from USB.
 
 ## Pins
 

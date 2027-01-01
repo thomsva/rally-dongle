@@ -490,17 +490,17 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_1.0x1.0mm_Drill0.5mm"
+	(footprint "rally-dongle:SWD_Pads_1x05_P2.00mm"
 		(layer "F.Cu")
-		(uuid "236c2452-c851-446b-91ee-04e8fb65b8e6")
+		(uuid "2d4558d8-8d6a-4ff0-a070-7497820c0b3f")
 		(at 112.85 101.1)
-		(descr "THT rectangular pad as test Point, square 1.0mm side length, hole diameter 0.5mm")
-		(tags "test point THT pad rectangle square")
-		(property "Reference" "TP1"
-			(at 0 -1.448 0)
+		(descr "SWD programming pads, 2.0 mm pitch: target voltage sense, SWCLK, GND, SWDIO, NRST. Plated 1.0 mm pads with 0.5 mm holes for spring pins or soldered wires")
+		(tags "SWD programming debug test pad STLINK")
+		(property "Reference" "J6"
+			(at 4 -1.7 0)
 			(layer "F.SilkS")
 			(hide yes)
-			(uuid "7785ab03-316f-4f28-a278-5c67594be5cd")
+			(uuid "2e3453c1-550a-487a-8577-4ab92ec8b7de")
 			(effects
 				(font
 					(size 1 1)
@@ -508,11 +508,11 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 0 1.55 0)
+		(property "Value" "SWD"
+			(at 4 3 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "480f76fa-7acf-4a63-8334-4d85dd37f6b2")
+			(uuid "64855976-cce6-4297-b7b7-87692c93b72c")
 			(effects
 				(font
 					(size 1 1)
@@ -522,130 +522,180 @@
 		)
 		(property "Datasheet" ""
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "415c67ff-a13d-405e-bdd2-029b31a4b5d7")
+			(uuid "fd7278fc-2c36-4d2d-ba65-5c043f8c6787")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property "Description" "SWD programming pad"
+		(property "Description" "SWD programming pads, 2.0 mm pitch: target voltage sense, SWCLK, GND, SWDIO, NRST"
 			(at 0 0 0)
-			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3cb0b78a-d722-4fc6-aeea-8689ddb5dea7")
+			(uuid "041259db-cd28-4702-bf0c-943a706074fb")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
 		)
-		(property ki_fp_filters "Pin* Test*")
-		(path "/cb2dbc32-2d6f-5112-bc56-ef33d255705b")
+		(property ki_fp_filters "SWD?Pads*")
+		(path "/94abafa0-9cd7-4cf8-ba2e-b59a2a5ab334")
 		(sheetname "/")
 		(sheetfile "rally-dongle.kicad_sch")
 		(units
 			(unit
 				(name "A")
-				(pins "1")
+				(pins "1" "2" "3" "4" "5")
 			)
 		)
-		(attr exclude_from_bom)
+		(attr through_hole exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
-		(fp_line
+		(fp_rect
 			(start -0.7 -0.7)
-			(end 0.7 -0.7)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "895f5f35-2c7c-423d-b252-8af4d1263a90")
-		)
-		(fp_line
-			(start -0.7 0.7)
-			(end -0.7 -0.7)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "b5ca6cc4-9159-499d-a6ba-47f3cf7f31fd")
-		)
-		(fp_line
-			(start 0.7 -0.7)
 			(end 0.7 0.7)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
+			(fill no)
 			(layer "F.SilkS")
-			(uuid "6fa84c9c-b542-4225-8180-e4a1cfd0f3df")
+			(uuid "8d860e65-ce77-4a2d-b850-3bfa67ea24ba")
 		)
-		(fp_line
-			(start 0.7 0.7)
-			(end -0.7 0.7)
+		(fp_circle
+			(center 2 0)
+			(end 2 0.7)
 			(stroke
 				(width 0.12)
 				(type solid)
 			)
+			(fill no)
 			(layer "F.SilkS")
-			(uuid "70e9c91b-5d9c-42a6-983c-034820d839b2")
+			(uuid "2ef9b2e3-38b7-4341-a8e1-0be177582884")
 		)
-		(fp_line
+		(fp_circle
+			(center 4 0)
+			(end 4 0.7)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "2077a014-2002-43e6-8fc8-2b756c882964")
+		)
+		(fp_circle
+			(center 6 0)
+			(end 6 0.7)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "a53c083e-f534-4f68-89fa-2b8da2a15785")
+		)
+		(fp_circle
+			(center 8 0)
+			(end 8 0.7)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "da01b920-bea1-4136-834b-f1448b16bb4f")
+		)
+		(fp_rect
 			(start -1 -1)
-			(end -1 1)
+			(end 9 1)
 			(stroke
 				(width 0.05)
 				(type solid)
 			)
+			(fill no)
 			(layer "F.CrtYd")
-			(uuid "0ff3c3bb-03ee-4bf5-baaf-6b346fd7efc9")
+			(uuid "387c9ed0-6d76-4634-8614-5884c25714d1")
 		)
-		(fp_line
-			(start -1 -1)
-			(end 1 -1)
+		(fp_rect
+			(start -0.5 -0.5)
+			(end 8.5 0.5)
 			(stroke
-				(width 0.05)
+				(width 0.1)
 				(type solid)
 			)
-			(layer "F.CrtYd")
-			(uuid "c8a062b8-63b1-492a-9ed4-c72130ac26f2")
-		)
-		(fp_line
-			(start 1 1)
-			(end -1 1)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "e875ce79-3f05-41f7-a04b-3a1e2ae1494d")
-		)
-		(fp_line
-			(start 1 1)
-			(end 1 -1)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(layer "F.CrtYd")
-			(uuid "e4c32c5f-b029-4ff2-ad1a-72940f91cfcd")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 -1.45 0)
+			(fill no)
 			(layer "F.Fab")
-			(uuid "31e75d7d-1613-4555-b7fc-9538ea65ca91")
+			(uuid "df432faf-2aad-46de-8a0b-7924f39f70ea")
+		)
+		(fp_text user "3V"
+			(at 0 1.3 0)
+			(layer "F.SilkS")
+			(uuid "c94dcd4f-9ef3-43f3-8929-893489f1e894")
 			(effects
 				(font
-					(size 1 1)
-					(thickness 0.15)
+					(size 0.8 0.8)
+					(thickness 0.13)
+				)
+			)
+		)
+		(fp_text user "CK"
+			(at 2 1.3 0)
+			(layer "F.SilkS")
+			(uuid "15ecc551-3e1a-47a4-959f-5618e4f80918")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.13)
+				)
+			)
+		)
+		(fp_text user "G"
+			(at 4 1.3 0)
+			(layer "F.SilkS")
+			(uuid "4c87064e-41e6-4b36-80d9-2c3cc29b82d9")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.13)
+				)
+			)
+		)
+		(fp_text user "IO"
+			(at 6 1.3 0)
+			(layer "F.SilkS")
+			(uuid "c58c19f8-f69b-4fbb-b083-faeaf8dadd23")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.13)
+				)
+			)
+		)
+		(fp_text user "RS"
+			(at 8 1.3 0)
+			(layer "F.SilkS")
+			(uuid "65dd5613-9110-40b3-bbce-fbca18aab466")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.13)
+				)
+			)
+		)
+		(fp_text user "${REFERENCE}"
+			(at 4 0 0)
+			(layer "F.Fab")
+			(uuid "74cb4614-7c9a-4971-b4bc-c212ce6636a2")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
 				)
 			)
 		)
@@ -656,9 +706,53 @@
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
 			(net "+3V3")
-			(pinfunction "1_1")
+			(pinfunction "VTref_1")
 			(pintype "passive")
-			(uuid "a6278802-5dd2-4e99-a2c3-6ddf0d25dec5")
+			(uuid "c07a3394-5607-45bb-82ef-3694f94562c0")
+		)
+		(pad "2" thru_hole circle
+			(at 2 0)
+			(size 1 1)
+			(drill 0.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/SWCLK")
+			(pinfunction "SWCLK_2")
+			(pintype "passive")
+			(uuid "5d2819b9-44ce-439f-8eb1-59fb4d5c669c")
+		)
+		(pad "3" thru_hole circle
+			(at 4 0)
+			(size 1 1)
+			(drill 0.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "GND")
+			(pinfunction "GND_3")
+			(pintype "passive")
+			(uuid "09d77110-a0c2-48d3-853f-7f5525255531")
+		)
+		(pad "4" thru_hole circle
+			(at 6 0)
+			(size 1 1)
+			(drill 0.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/SWDIO")
+			(pinfunction "SWDIO_4")
+			(pintype "passive")
+			(uuid "454244c0-cf51-43d5-88c5-52a996f8f475")
+		)
+		(pad "5" thru_hole circle
+			(at 8 0)
+			(size 1 1)
+			(drill 0.5)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(net "/NRST")
+			(pinfunction "NRST_5")
+			(pintype "passive")
+			(uuid "63ae477c-915f-4615-ad03-ec8e1d5b4002")
 		)
 		(embedded_fonts no)
 	)
@@ -1009,120 +1103,6 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
-		(layer "F.Cu")
-		(uuid "4018398f-1b25-4e2a-abda-720c16c40e89")
-		(at 120.85 101.1)
-		(descr "THT pad as test Point, diameter 1.0mm, hole diameter 0.5mm")
-		(tags "test point THT pad")
-		(property "Reference" "TP4"
-			(at 0 -1.448 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "741bb1bf-4acd-402b-8f46-72b79d2952f0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "NRST"
-			(at 0 1.55 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "64b03a3d-c790-4867-87f6-58b94335e956")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "35d6177a-7a76-493d-a87e-adc77bc7ab5b")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "SWD programming pad"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "0941fdff-5407-4660-bad1-9ed73f150b7f")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Pin* Test*")
-		(path "/284c75c0-8ee3-519f-84c7-9ce3d86c48f7")
-		(sheetname "/")
-		(sheetfile "rally-dongle.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
-		(attr exclude_from_bom)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center 0 0)
-			(end 0 0.7)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "1be079fd-382b-4a98-aa2f-98572b6d997f")
-		)
-		(fp_circle
-			(center 0 0)
-			(end 1 0)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "f07719ba-86b8-44b7-8947-f2397236ad2c")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 -1.45 0)
-			(layer "F.Fab")
-			(uuid "1ab6feba-8ca4-40de-b432-c76052fc8fad")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "1" thru_hole circle
-			(at 0 0)
-			(size 1 1)
-			(drill 0.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "/NRST")
-			(pinfunction "1_1")
-			(pintype "passive")
-			(uuid "eaabeda2-5ca3-4aca-98a3-5903b0d53224")
-		)
-		(embedded_fonts no)
 	)
 	(footprint "Connector_USB:USB_C_Receptacle_GCT_USB4085"
 		(layer "F.Cu")
@@ -2536,120 +2516,6 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
-		(layer "F.Cu")
-		(uuid "76b58802-ece1-45f2-b34b-4ee3681a642f")
-		(at 118.85 101.1)
-		(descr "THT pad as test Point, diameter 1.0mm, hole diameter 0.5mm")
-		(tags "test point THT pad")
-		(property "Reference" "TP2"
-			(at 0 -1.448 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d69c7066-b4b2-474e-a313-a9acc47978ef")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "SWDIO"
-			(at 0 1.55 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "f702199e-7763-4729-9c94-b6b679fd78c8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "a782f6aa-cf1c-424f-ba0e-4942a73a50a3")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "SWD programming pad"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c5facaa8-b060-4602-ad64-b7cded1dad32")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Pin* Test*")
-		(path "/a9aa4b2d-7f34-593e-aa31-72836b358fef")
-		(sheetname "/")
-		(sheetfile "rally-dongle.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
-		(attr exclude_from_bom)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center 0 0)
-			(end 0 0.7)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "d9d7cac2-25ca-4cd2-b2c2-2aada00b4443")
-		)
-		(fp_circle
-			(center 0 0)
-			(end 1 0)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "63a56483-593e-4a9f-8e03-bc583ea0e232")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 -1.45 0)
-			(layer "F.Fab")
-			(uuid "94843ca5-fb8f-4628-96c2-828ed337c643")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "1" thru_hole circle
-			(at 0 0)
-			(size 1 1)
-			(drill 0.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "/SWDIO")
-			(pinfunction "1_1")
-			(pintype "passive")
-			(uuid "313023c5-3914-4fbd-a532-3cd430b0f07d")
-		)
-		(embedded_fonts no)
-	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "abc0cbc6-8bfe-40ba-8c59-c34da751d1b5")
@@ -2823,120 +2689,6 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
-		(layer "F.Cu")
-		(uuid "ae2e6df3-3431-40e9-8630-74b16ff24d9a")
-		(at 114.85 101.1)
-		(descr "THT pad as test Point, diameter 1.0mm, hole diameter 0.5mm")
-		(tags "test point THT pad")
-		(property "Reference" "TP3"
-			(at 0 -1.448 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "5df321a7-f7bc-4011-8c1e-f9d8bd20c0b3")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "SWCLK"
-			(at 0 1.55 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cc7a03a5-e975-4a98-8bbf-b3335dbf6d94")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "432bba41-7913-4c72-9242-aecfd888ea51")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "SWD programming pad"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "da9c7a07-bba4-4e72-b24a-b8540ea9cc56")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Pin* Test*")
-		(path "/846d7ca2-93f7-5d76-a52c-84ece4bb567e")
-		(sheetname "/")
-		(sheetfile "rally-dongle.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
-		(attr exclude_from_bom)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center 0 0)
-			(end 0 0.7)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "52d3857e-2d12-4096-91ab-6b0080e389d9")
-		)
-		(fp_circle
-			(center 0 0)
-			(end 1 0)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "8a4285b5-4737-4a04-9e8c-b64860bf8720")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 -1.45 0)
-			(layer "F.Fab")
-			(uuid "4179cda4-9ed9-4f2e-87ec-4b5034749ba4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "1" thru_hole circle
-			(at 0 0)
-			(size 1 1)
-			(drill 0.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "/SWCLK")
-			(pinfunction "1_1")
-			(pintype "passive")
-			(uuid "3551f0b3-43ce-4d48-bac0-67ce15925d80")
-		)
-		(embedded_fonts no)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "F.Cu")
@@ -3569,120 +3321,6 @@
 				(xyz 0 0 0)
 			)
 		)
-	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
-		(layer "F.Cu")
-		(uuid "eac9a57f-fd24-4daf-a7a6-982c8faeb696")
-		(at 116.85 101.1)
-		(descr "THT pad as test Point, diameter 1.0mm, hole diameter 0.5mm")
-		(tags "test point THT pad")
-		(property "Reference" "TP5"
-			(at 0 -1.448 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3b920bff-5321-48d8-a04a-3c158db1acbc")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 0 1.55 0)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "c8e5852b-6b15-4309-b83a-1aa286fdb75b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "27074fb9-f2d5-40a1-80a9-873b1a8d1d92")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "SWD programming pad"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "98bfd7ba-ada7-4ca6-8996-8fca9a23aac6")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Pin* Test*")
-		(path "/a8b2d1e7-f5d7-54d8-851c-38297e0a7d25")
-		(sheetname "/")
-		(sheetfile "rally-dongle.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
-		(attr exclude_from_bom)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center 0 0)
-			(end 0 0.7)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "6670871c-3716-4953-8673-fec56fe07a7a")
-		)
-		(fp_circle
-			(center 0 0)
-			(end 1 0)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "057813b9-7658-47aa-bd40-2501df4d8f6d")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 -1.45 0)
-			(layer "F.Fab")
-			(uuid "cdf26e8f-5dda-4340-bf55-045133256b56")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "1" thru_hole circle
-			(at 0 0)
-			(size 1 1)
-			(drill 0.5)
-			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
-			(net "GND")
-			(pinfunction "1_1")
-			(pintype "passive")
-			(uuid "d5def8f6-a554-47c7-b986-ea41000c6e58")
-		)
-		(embedded_fonts no)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 		(layer "B.Cu")
@@ -7410,61 +7048,6 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "5cde053e-dfb7-4363-b74b-720a19cf8031")
-	)
-	(gr_text "3V"
-		(at 112.85 102.4 0)
-		(layer "F.SilkS")
-		(uuid "556ccc19-deed-4c8d-b2b7-4af1ff59a9b3")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.13)
-			)
-		)
-	)
-	(gr_text "CK"
-		(at 114.85 102.4 0)
-		(layer "F.SilkS")
-		(uuid "4f5b5bf9-f7a8-4ce4-8816-4f81851dd091")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.13)
-			)
-		)
-	)
-	(gr_text "G"
-		(at 116.85 102.4 0)
-		(layer "F.SilkS")
-		(uuid "fe1156c2-b86f-44bb-8f29-c460000d2c3e")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.13)
-			)
-		)
-	)
-	(gr_text "IO"
-		(at 118.85 102.4 0)
-		(layer "F.SilkS")
-		(uuid "329f8c99-75f8-4f95-9dbc-fa64090c57a0")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.13)
-			)
-		)
-	)
-	(gr_text "RS"
-		(at 120.85 102.4 0)
-		(layer "F.SilkS")
-		(uuid "b4d95c7a-b6e7-43a5-8020-b83430f1caf7")
-		(effects
-			(font
-				(size 0.8 0.8)
-				(thickness 0.13)
-			)
-		)
 	)
 	(gr_text "S"
 		(at 127.5 100.62 0)
